@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>入驻第一分钟：从空白工作台到第一份可复用成果 | 星耀枢纽</title>
+<meta name="description" content="星耀枢纽入驻第一分钟完整指南：写下目标与现状生成《我的第一份行动计划》，任务内 AI 小队三阶段生成办事卡草案，确认采纳进入我的成果并推进首次上手进度，基于此新建复用。">
+<style>
+:root{--bg:#070b1a;--line:rgba(255,255,255,.1);--tx:#f2f5ff;--tx2:#b9c3e6;--tx3:#8391bd;--acc:#7c9cff;--acc2:#62e6c8;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:15px/1.78 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--tx);background:radial-gradient(1000px 480px at 85% -10%,rgba(124,156,255,.22),transparent 62%),radial-gradient(720px 400px at 5% 5%,rgba(98,230,200,.09),transparent 56%),var(--bg);min-height:100vh}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.84);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:900px;margin:0 auto;padding:13px 20px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--tx);white-space:nowrap}
+.dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 0 14px rgba(124,156,255,.9)}
+.nav .cta-sm{margin-left:auto;padding:8px 14px;border-radius:999px;background:linear-gradient(135deg,var(--acc),#8b7dff);color:#fff;font-weight:700;font-size:13px;white-space:nowrap}
+.wrap{max-width:900px;margin:0 auto;padding:46px 20px 0}
+.kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;border:1px solid rgba(124,156,255,.35);background:rgba(124,156,255,.1);color:#c9d6ff;font-size:12.5px;font-weight:600}
+h1{font-size:clamp(30px,5.4vw,48px);line-height:1.22;letter-spacing:-1px;margin:18px 0 12px;font-weight:850}
+.lead{font-size:16.5px;color:var(--tx2);margin-bottom:24px}
+.lead b{color:var(--tx)}
+h2{font-size:clamp(22px,3.6vw,30px);line-height:1.3;margin:0 0 16px;font-weight:800}
+.sec{margin-top:42px}
+.sub{color:var(--tx2);margin-bottom:16px}
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{position:relative;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:var(--radius)}
+.step:before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:850;font-size:17px;color:#071022;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{font-size:14px;color:var(--tx2);margin:3px 0}
+.step b{color:var(--tx)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--tx);background:rgba(124,156,255,.08);font-weight:750}
+td{color:var(--tx2)}td b{color:var(--tx)}
+tr:last-child td{border-bottom:none}
+.note{margin-top:18px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,212,121,.3);background:rgba(255,212,121,.07);color:#f3e2b8;font-size:13.5px}
+ul.clean{list-style:none;display:grid;gap:10px}
+ul.clean li{position:relative;padding-left:22px;color:var(--tx2);font-size:14px}
+ul.clean li:before{content:"";position:absolute;left:2px;top:10px;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+ul.clean b{color:var(--tx)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{padding:12px 18px;border-radius:12px;font-weight:750;border:1px solid var(--line);color:var(--tx);background:rgba(255,255,255,.04)}
+.btn.p{background:linear-gradient(135deg,var(--acc),#8b7dff);border-color:transparent;color:#fff}
+.card-cta{margin-top:46px;padding:24px;border-radius:var(--radius);border:1px solid rgba(124,156,255,.35);background:linear-gradient(135deg,rgba(124,156,255,.14),rgba(98,230,200,.06))}
+.card-cta h2{margin-bottom:8px}.card-cta p{color:var(--tx2)}
+footer{margin-top:54px;border-top:1px solid var(--line);padding:24px 20px 44px;color:var(--tx3);font-size:12.5px}
+.foot{max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+.foot a{color:var(--tx2)}
+@media(max-width:640px){.nav{padding:12px 16px}.wrap{padding-top:36px}h1{font-size:30px}.step{grid-template-columns:40px 1fr;padding:16px;gap:12px}.step:before{width:36px;height:36px;font-size:15px}th,td{padding:10px 11px;font-size:13px}.btns .btn{flex:1;text-align:center}.foot{display:block}.foot span{display:block;margin-bottom:8px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="./"><span class="dot"></span>星耀枢纽</a>
+    <a class="cta-sm" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=c69c24eb4e454f3fb753f0d9f654d048" target="_blank" rel="noopener">进入公测 ↗</a>
+  </div>
+</header>
+<main class="wrap">
+  <span class="kicker">GUIDE · 入驻第一分钟</span>
+  <h1>从空白工作台，到第一份可复用成果</h1>
+  <p class="lead">很多 AI 工具注册完只给你一个输入框。星耀枢纽想做的是<b>把 AI 扣进现实</b>：入驻后的第一分钟，先给你一件能做完的小事，再把结果留下来，下一次回来接着用。</p>
+
+  <section class="sec">
+    <h2>四步做完第一件小事</h2>
+    <div class="steps">
+      <div class="step"><div>
+        <h3>写下一句目标与现状 → 生成《我的第一份行动计划》</h3>
+        <p><b>你会看到：</b>工作台首任务卡，只需要填「想做成的事」和「当前卡点」。</p>
+        <p><b>你要做什么：</b>用一句大白话写清楚，例如“想做校园服务，但不知道从哪开始”。</p>
+        <p><b>完成标志：</b>拿到一份可执行的行动草案；AI 输出默认标注为参考草案。</p>
+      </div></div>
+      <div class="step"><div>
+        <h3>任务内 AI 小队 → 三阶段生成办事卡草案</h3>
+        <p><b>你会看到：</b>围绕同一任务分阶段给出拆解、执行步骤与注意事项，最后收束成一张可确认的办事卡。</p>
+        <p><b>你要做什么：</b>补充你的真实背景（时间、预算、已有资源），让草案更贴近现实。</p>
+        <p><b>完成标志：</b>得到一张能逐项确认的办事卡，而不是一段聊完就散的对话。</p>
+      </div></div>
+      <div class="step"><div>
+        <h3>确认采纳 → 自动进入「我的成果」</h3>
+        <p><b>你会看到：</b>确认采纳后，办事卡自动计入成果库，首次上手进度实时推进（4 步进度卡：入驻 → 首个计划 → 计划步骤 → 首份成果）。</p>
+        <p><b>你要做什么：</b>检查草案是否符合你的实际情况，确认采纳或先修改再确认。</p>
+        <p><b>完成标志：</b>「我的成果」里出现第一份由你确认的成果，进度卡前进一格。</p>
+      </div></div>
+      <div class="step"><div>
+        <h3>基于此新建 → 持续复用的下一步</h3>
+        <p><b>你会看到：</b>「我的成果与复用中心」提供「基于此新建」，下一步任务流继续推荐下一件该做的事。</p>
+        <p><b>你要做什么：</b>点「基于此新建」，系统自动预填上一版任务与背景，直接开始下一版或下一单。</p>
+        <p><b>完成标志：</b>不用从零重来，第二次使用自然接上第一次的成果。</p>
+      </div></div>
+    </div>
+    <p class="note"><b>人工确认边界：</b>AI 生成的行动计划与办事卡均为参考草案；对外发布、交易、签约与承诺由你本人确认后再执行。</p>
+  </section>
+
+  <section class="sec">
+    <h2>四个常见卡点，对应四个入口</h2>
+    <table>
+      <thead><tr><th>你可能卡在哪</th><th>对应入口</th><th>它怎么帮你</th></tr></thead>
+      <tbody>
+        <tr><td>注册完不知道点哪</td><td><b>首次上手进度</b></td><td>4 步进度卡显示当前走到哪一步、还差什么，点击直达任务</td></tr>
+        <tr><td>AI 回答很泛，落不了地</td><td><b>任务内 AI 小队与办事卡</b></td><td>围绕具体任务分阶段拆解，收束成逐项可确认的办事卡</td></tr>
+        <tr><td>做完的成果散落找不到</td><td><b>我的成果与复用中心</b></td><td>集中查看真实成果，一键「基于此新建」自动预填</td></tr>
+        <tr><td>做完一次就断了</td><td><b>下一步任务流</b></td><td>根据当前进度推荐下一步，把下一次使用接上</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2>真实与边界</h2>
+    <ul class="clean">
+      <li><b>默认本机免费引擎优先，零费用可用。</b>需要更强模型时，界面会先明示费用与消耗，不偷偷扣费。</li>
+      <li><b>没有数据，就显示真实空态。</b>不用假数字、假列表填充界面；页面上的每个数都可以溯源。</li>
+      <li><b>AI 输出是参考草案。</b>对外发布、交易、签约与承诺由用户确认；不承诺收益，不编造用户数、收入、融资或排名。</li>
+      <li><b>持续迭代中。</b>上述能力为最新版本，已在开发机完成构建与移动端仿真回归（WebKit / Chromium 各 15/15）；公测公网入口由 WorkBuddy 托管，更新后生效。</li>
+    </ul>
+  </section>
+
+  <section class="card-cta">
+    <h2>现在就试第一分钟</h2>
+    <p>打开公测入口，按四步走一遍；也可以先看公开展示主页了解全部 6 个核心模块。</p>
+    <div class="btns">
+      <a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=c69c24eb4e454f3fb753f0d9f654d048" target="_blank" rel="noopener">进入公测，领取第一份行动计划 ↗</a>
+      <a class="btn" href="./">返回公开展示主页</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <span>星耀枢纽 · STELLAR HUB ｜ 把 AI 扣进现实</span>
+    <span>
+      <a href="https://github.com/yjw0806/YAN99999" target="_blank" rel="noopener">GitHub 公开仓库</a> ·
+      <a href="https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3" target="_blank" rel="noopener">公测落地页</a> ·
+      <a href="https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html" target="_blank" rel="noopener">长文页</a> ·
+      更新：2026-12-18
+    </span>
+  </div>
+</footer>
+</body>
+</html>
