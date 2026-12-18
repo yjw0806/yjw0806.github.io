@@ -31,8 +31,7 @@
 
 ## 联系方式
 - 邮箱：1204776001@qq.com
-- 电话 / 微信同号：18103134557（tel:18103134557）
-- 微信群：星耀枢纽交流群（二维码 12 月 25 日前有效，失效请改用邮箱或电话联系）
+- 微信群：星耀枢纽交流群（二维码 12 月 25 日前有效，失效请改用邮箱联系）
 - 微信群二维码图片：https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7
 - GitHub：https://github.com/yjw0806/YAN99999
 - GitHub Issues：https://github.com/yjw0806/YAN99999/issues
