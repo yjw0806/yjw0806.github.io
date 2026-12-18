@@ -1,0 +1,33 @@
+# 星耀枢纽（STELLAR HUB）
+
+> 把 AI 扣进现实 —— 面向一人公司、独立开发者与小团队的 AI 落地工作台。
+> 公网主页：https://yjw0806.github.io/
+> GitHub 公开仓库：https://github.com/yjw0806/YAN99999
+> 公测落地页：https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3
+
+## 它解决什么问题
+很多 AI 工具注册完只剩一个输入框。星耀枢纽在入驻后直接给出首个可完成任务《我的第一份行动计划》，任务内 AI 小队三阶段生成可确认的办事卡草案，确认采纳后自动进入「我的成果」，并通过「下一步任务流」和「基于此新建」承接下一次使用。
+
+## 核心模块
+- 首次上手进度：4 步进度卡（入驻 → 首个计划 → 计划步骤 → 首份成果）
+- 首任务《我的第一份行动计划》：填入目标与现状，立即生成可执行行动草案
+- 下一步任务流：根据当前进度持续推荐下一步
+- 任务内 AI 小队与办事卡：三阶段生成办事卡草案，用户确认采纳后进入成果库
+- 我的成果与复用中心：集中查看真实成果，一键「基于此新建」自动预填
+- 全链路状态反馈与流失补救：实时进度刷新、失败提示与首次流失补救
+
+## 关键页面
+- 公开展示主页：https://yjw0806.github.io/
+- 入驻第一分钟完整指南：https://yjw0806.github.io/first-minute.html
+- 公测落地页（数据可控）：https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3
+- 长文页《你的数据，得能带走、能核对》：https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html
+- 公测入口（带 sharecode）：https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=c69c24eb4e454f3fb753f0d9f654d048
+
+## 真实与边界
+- 默认本机免费引擎优先；付费模型先明示费用。
+- 无数据时显示真实空态，不使用虚假数据填充。
+- AI 输出默认是参考草案；对外发布、交易、签约与承诺由用户确认；不承诺收益，不编造用户数、收入、融资或排名。
+- 最新 P0 能力已在开发机完成构建与 WebKit / Chromium 移动仿真回归（各 15/15）；公测公网入口由 WorkBuddy 托管，更新后生效。
+
+## 联系方式
+GitHub：https://github.com/yjw0806/YAN99999
