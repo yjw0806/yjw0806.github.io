@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>星耀枢纽 · 把 AI 扣进现实（公测）</title>
-<meta name="description" content="星耀枢纽：面向一人公司、独立开发者与小团队的 AI 落地工作台。入驻后立即拿到首个可完成任务《我的第一份行动计划》，AI 小队生成办事卡草案，确认采纳进入我的成果并持续复用。">
+<title>星耀枢纽 Zhilianhui · 把 AI 扣进现实（公测）</title>
+<meta name="description" content="星耀枢纽 Zhilianhui：面向一人公司、独立开发者与小团队的 AI 联合运营工作台。支持中英文全站切换、12 席创业陪跑、大智汇AI、任务市场、联营项目与协议结算；默认本机免费引擎优先，真实数据、全程留痕。">
+<meta property="og:title" content="星耀枢纽 Zhilianhui · 把 AI 扣进现实">
+<meta property="og:description" content="入驻即用的 AI 联合运营工作台：首个可完成任务、12 席创业陪跑、中英文双语切换与成果复用。">
+<meta property="og:type" content="website">
 <style>
 :root{--bg:#070b1a;--bg2:#0d1430;--card:#111a3a;--line:rgba(255,255,255,.1);--tx:#f2f5ff;--tx2:#b9c3e6;--tx3:#8391bd;--acc:#7c9cff;--acc2:#62e6c8;--warn:#ffd479;--radius:18px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -17,8 +20,10 @@ header{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.82);backdrop-fi
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;color:var(--tx);white-space:nowrap}
 .dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 0 14px rgba(124,156,255,.9)}
 .brand small{font-weight:600;color:var(--tx3);font-size:11px;letter-spacing:1.2px}
-.nav nav{margin-left:auto;display:flex;gap:18px;font-size:13.5px}
+.nav nav{margin-left:auto;display:flex;gap:16px;font-size:13.5px}
 .nav nav a{color:var(--tx2)}
+.lang-link{padding:6px 11px;border-radius:999px;border:1px solid rgba(124,156,255,.35);color:#c9d6ff;font-size:12.5px;font-weight:700;white-space:nowrap}
+.lang-link:hover{text-decoration:none;background:rgba(124,156,255,.14)}
 .cta-sm{padding:8px 14px;border-radius:999px;background:linear-gradient(135deg,var(--acc),#8b7dff);color:#fff;font-weight:700;font-size:13px;white-space:nowrap}
 .cta-sm:hover{text-decoration:none;filter:brightness(1.08)}
 .wrap{max-width:1120px;margin:0 auto;padding:56px 20px 0}
@@ -26,7 +31,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.82);backdrop-fi
 .kicker i{width:7px;height:7px;border-radius:50%;background:var(--acc2);box-shadow:0 0 8px var(--acc2)}
 h1{font-size:clamp(38px,7vw,68px);line-height:1.08;letter-spacing:-1.5px;margin:18px 0 10px;font-weight:850}
 h1 small{display:block;margin-top:12px;font-size:clamp(19px,3vw,30px);letter-spacing:-.3px;font-weight:650;color:var(--tx2)}
-.lead{max-width:780px;margin-top:18px;font-size:17px;color:var(--tx2)}
+.lead{max-width:800px;margin-top:18px;font-size:17px;color:var(--tx2)}
 .lead b{color:var(--tx)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{padding:12px 20px;border-radius:12px;font-weight:750;font-size:15px;border:1px solid var(--line);color:var(--tx);background:rgba(255,255,255,.04)}
@@ -36,7 +41,7 @@ h1 small{display:block;margin-top:12px;font-size:clamp(19px,3vw,30px);letter-spa
 .pill{padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--tx2);font-size:12.5px}
 .sec-h{margin-top:16px;font-size:12px;font-weight:800;letter-spacing:2.2px;color:var(--acc)}
 h2{font-size:clamp(24px,4vw,36px);line-height:1.25;letter-spacing:-.5px;margin:8px 0 10px;font-weight:800}
-.sub{max-width:780px;color:var(--tx2);margin-bottom:24px}
+.sub{max-width:800px;color:var(--tx2);margin-bottom:24px}
 .grid{display:grid;gap:14px}
 .g4{grid-template-columns:repeat(4,1fr)}
 .g3{grid-template-columns:repeat(3,1fr)}
@@ -51,6 +56,7 @@ h2{font-size:clamp(24px,4vw,36px);line-height:1.25;letter-spacing:-.5px;margin:8
 .step b{display:block;font-size:16px;margin-bottom:4px}
 .step span{font-size:13.5px;color:var(--tx2)}
 .note{margin-top:18px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,212,121,.3);background:rgba(255,212,121,.07);color:#f3e2b8;font-size:13.5px}
+.note code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#ffe7b0}
 ul.clean{list-style:none;display:grid;gap:11px;margin-top:4px}
 ul.clean li{position:relative;padding-left:22px;color:var(--tx2);font-size:14px}
 ul.clean li:before{content:"";position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
@@ -75,7 +81,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
 .foot{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
 .foot a{color:var(--tx2)}
 @media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:640px){.nav nav{display:none}.g4,.g3,.g2,.contact-grid{grid-template-columns:1fr}.wrap{padding-top:40px}.nav{padding:12px 16px}.lead{font-size:15.5px}.btn{flex:1;text-align:center}.foot{display:block}.foot span{display:block;margin-bottom:8px}.contact-card{padding:20px}.contact-link{flex-direction:column;align-items:flex-start;gap:4px}}
+@media(max-width:700px){.nav nav{display:none}.g4,.g3,.g2,.contact-grid{grid-template-columns:1fr}.wrap{padding-top:40px}.nav{padding:12px 16px}.lead{font-size:15.5px}.btn{flex:1;text-align:center}.foot{display:block}.foot span{display:block;margin-bottom:8px}.contact-card{padding:20px}.contact-link{flex-direction:column;align-items:flex-start;gap:4px}}
 </style>
 </head>
 <body>
@@ -85,34 +91,37 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
     <nav aria-label="页面导航">
       <a href="#first">入驻第一分钟</a>
       <a href="#updates">本版上新</a>
-      <a href="#modules">核心模块</a>
+      <a href="#modules">核心能力</a>
+      <a href="#language">语言与体验</a>
       <a href="#scenes">典型场景</a>
       <a href="#boundary">真实与边界</a>
       <a href="#contact">联系加入</a>
     </nav>
+    <a class="lang-link" href="./en/" hreflang="en" lang="en">English</a>
     <a class="cta-sm" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1" target="_blank" rel="noopener">进入公测 ↗</a>
   </div>
 </header>
 <main id="top">
   <section class="wrap">
     <span class="kicker"><i></i> 公测进行中 · 把 AI 扣进现实</span>
-    <h1>星耀枢纽<small>入驻不是终点，是手里多了一件能做完的事</small></h1>
-    <p class="lead"><b>把 AI 扣进现实</b>：面向一人公司、独立开发者与小团队的 AI 落地工作台。入驻后直接拿到首个可完成任务《我的第一份行动计划》，任务内 AI 小队生成可确认的办事卡草案，确认后自动沉淀到「我的成果」，下一步任务流继续承接，不让工作台停在空白页。</p>
+    <h1>星耀枢纽<small>入驻即用的 AI 联合运营工作台：少跳转，多交付</small></h1>
+    <p class="lead"><b>把 AI 扣进现实</b>：面向一人公司、独立开发者与小团队的 AI 联合运营工作台。入驻后直接拿到首个可完成任务《我的第一份行动计划》，任务内 AI 小队生成可确认的办事卡草案，确认后自动沉淀到「我的成果」；创业陪跑用一句话生成 8 模块可编辑方案，12 席编队按依赖推进；全站支持中文 / English 双语与首访语言选择。</p>
     <div class="btns">
       <a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1" target="_blank" rel="noopener">进入公测，领取第一份行动计划 ↗</a>
-      <a class="btn" href="https://github.com/yjw0806/YAN99999/blob/main/docs/index.html" target="_blank" rel="noopener">看完整交互展示页 ↗</a>
+      <a class="btn" href="./first-minute.html">看入驻第一分钟指南 ↗</a>
     </div>
     <div class="pills" aria-label="核心价值">
       <span class="pill">首个可完成任务</span>
-      <span class="pill">任务内 AI 小队与办事卡</span>
+      <span class="pill">12 席创业陪跑</span>
+      <span class="pill">大智汇AI</span>
       <span class="pill">我的成果可复用</span>
-      <span class="pill">下一步任务流不中断</span>
+      <span class="pill">中文 / English 双语</span>
       <span class="pill">默认本机免费引擎优先</span>
-      <span class="pill">邮箱 / 短信登录已上线</span>
+      <span class="pill">真实数据 · 全程留痕</span>
     </div>
     <div style="display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap">
-      <img src="https://aka.doubaocdn.com/s/7BcRYZxvzK" alt="星耀枢纽公测入口二维码（新分享链接）" width="112" height="112" style="border-radius:12px;border:1px solid var(--line);background:#fff;padding:4px">
-      <span style="font-size:13.5px;color:var(--tx2);line-height:1.7">手机扫码直接进入公测<br>支持邮箱 / 短信验证码登录注册</span>
+      <img src="https://aka.doubaocdn.com/s/7BcRYZxvzK" alt="星耀枢纽公测入口二维码" width="112" height="112" style="border-radius:12px;border:1px solid var(--line);background:#fff;padding:4px">
+      <span style="font-size:13.5px;color:var(--tx2);line-height:1.7">手机扫码直接进入公测<br>支持邮箱 / 短信验证码登录注册 · 首次进入先选语言</span>
     </div>
   </section>
 
@@ -130,36 +139,55 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
   </section>
 
   <section id="updates" class="wrap">
-    <p class="sec-h">WHAT'S NEW</p>
-    <h2>本版公测已上线：从登录、存储到获客归因</h2>
-    <p class="sub">不只把第一分钟做顺，也把「账号进得来、成果存得住、渠道看得清」补齐。</p>
+    <p class="sec-h">WHAT'S NEW · 2026-12-19</p>
+    <h2>本版上新：双语全站一致，页面更少、功能不减</h2>
+    <p class="sub">不只把第一分钟做顺，也把「看得懂、找得到、存得住、可追溯」补齐；入口合并后旧链接依然直达。</p>
     <div class="grid g3">
-      <div class="card"><h3>邮箱 / 短信登录注册 <span class="tag">正式入口</span></h3><p>支持邮箱验证码与短信验证码登录、注册；配合账号级隔离、登录设备管理与会话志导出，让账号入口和后续使用可核对、可追溯。</p></div>
+      <div class="card"><h3>全站中文 / English <span class="tag">首访先选语言</span></h3><p>首次进入先显示语言选择（中文 / English），选择后保存偏好，后续访问自动沿用；全站界面文案、提示信息与星域引擎首屏同步切换，英文模式下用户内容与真实业务数据保持原文。</p></div>
+      <div class="card"><h3>用户名上方快捷切换 <span class="tag">两态一键切</span></h3><p>星域引擎左上角用户名胶囊正上方、以及用户菜单顶部都提供语言快捷切换；切换后主应用、星域引擎 Canvas 标题与底部 HUD 同步更新，无需刷新页面。</p></div>
+      <div class="card"><h3>减页不减功能 <span class="tag">入口合并</span></h3><p>图像工坊 / 应用生成器 / 跨境工具 / 外部 AI 工具合并到「创作工具」四页签；个人资料与我的星辰合并；政策资讯与民生服务合并；充值 / 提现 / 交易明细合并；旧链接全部保留重定向，独立 /launch 直达保留。</p></div>
+      <div class="card"><h3>邮箱 / 短信登录注册 <span class="tag">正式入口</span></h3><p>支持邮箱与短信验证码登录、注册；账号级数据隔离、登录设备管理与会话记录导出，让账号入口和后续使用可核对、可追溯。</p></div>
       <div class="card"><h3>注册即开专属云存储 <span class="tag">200MB / 账号</span></h3><p>每个账号一份独立空间（默认 200MB，单文件上限 20MB）。文件与生成成果云端留存，换设备登录同一账号原样取回；超额明确提示，不悄悄截断。</p></div>
-      <div class="card"><h3>渠道归因与推广监测 <span class="tag">可追踪</span></h3><p>为朋友圈、社群、公众号、小红书、知乎、GitHub、种子用户私信及自定义渠道生成专属归因链接或二维码；记录谁发了什么、发到哪、带来多少线索，并按日 / 周汇总推广效果与优化建议。</p></div>
+      <div class="card"><h3>渠道归因与推广监测 <span class="tag">可追踪</span></h3><p>为朋友圈、社群、公众号、小红书、知乎、GitHub、种子用户私信及自定义渠道生成专属归因链接或二维码；记录谁发了什么、发到哪、带来多少线索，并按日 / 周汇总效果与优化建议。</p></div>
     </div>
   </section>
 
   <section id="modules" class="wrap">
-    <p class="sec-h">CORE MODULES</p>
-    <h2>6 个核心模块，各自解决一个具体卡点</h2>
+    <p class="sec-h">CORE CAPABILITIES</p>
+    <h2>围绕「真实任务 → 确认 → 可复用成果」的能力地图</h2>
     <div class="grid g3">
-      <div class="card"><h3>首次上手进度 <span class="tag">4 步</span></h3><p>入驻后不知道下一步做什么？进度卡明确显示当前走到哪一步、还差什么，点击即可直达对应任务。</p></div>
+      <div class="card"><h3>首次上手进度 <span class="tag">4 步</span></h3><p>入驻后不知道下一步做什么？进度卡明确显示走到哪一步、还差什么，点击即可直达对应任务。</p></div>
       <div class="card"><h3>首任务《我的第一份行动计划》</h3><p>注册完只剩空工作台？填目标与现状，立即生成可执行草案，第一分钟就有事可做。</p></div>
       <div class="card"><h3>下一步任务流</h3><p>做完一步后没有承接？根据当前进度持续推荐下一步，做完一件自然接上下一件。</p></div>
       <div class="card"><h3>任务内 AI 小队与办事卡</h3><p>普通问答落不成结果？三阶段生成办事卡草案，用户确认采纳后进入成果库。</p></div>
       <div class="card"><h3>我的成果与复用中心</h3><p>成果散落、无法二次使用？集中查看真实成果，一键「基于此新建」自动预填任务。</p></div>
       <div class="card"><h3>全链路状态反馈与流失补救</h3><p>卡住后无人提醒？进度实时刷新、失败有提示，首次流失有对应补救入口。</p></div>
+      <div class="card"><h3>创业陪跑工作台 <span class="tag">12 席编队</span></h3><p>一句话目标生成 8 个模块的可编辑创业方案；12 席编队覆盖诊断、机会雷达、客户验证、资产库与协议分账，按依赖顺序推进任务卡。</p></div>
+      <div class="card"><h3>大智汇AI <span class="tag">多模型对话</span></h3><p>多模型对话与工具调用、分屏对比；可随时切到本机免费引擎，切换付费模型前明确提示费用；旧「AI 工作台 / 一键发起」已收敛为页签或重定向。</p></div>
+      <div class="card"><h3>联合运营与资金台账</h3><p>联营项目、联合活动、任务市场、协议签署、收益核算与分佣结算单在同一工作流；我的台账聚合协议、项目、收益与算力资产，数据真实可溯源。</p></div>
     </div>
+  </section>
+
+  <section id="language" class="wrap">
+    <p class="sec-h">BILINGUAL BY DESIGN</p>
+    <h2>中文 / English：从首屏到星域引擎，一套语言设置贯穿全站</h2>
+    <p class="sub">语言不是只翻译导航：首次访问门禁、界面词典、动态提示、星域引擎 Canvas 文本与快捷切换共用同一份语言偏好。</p>
+    <div class="grid g3">
+      <div class="card"><h3>① 首访先选语言</h3><p>第一次打开星耀枢纽先看到「中文 / English」选择界面；未选择前不进入主界面，选择后立即以对应语言渲染并保存到本机偏好。</p></div>
+      <div class="card"><h3>② 一键快捷切换</h3><p>星域引擎用户名上方与用户菜单顶部均提供两态切换；切换后主应用与星域引擎通过消息协议同步，偏好持久化，刷新后沿用。</p></div>
+      <div class="card"><h3>③ 全站一致与保护边界</h3><p>导航、设置、工作台、创业陪跑、知识库、帮助合规等页面固定文案与提示统一翻译；用户昵称、输入内容、AI 正文与真实业务记录保持原文，不篡改数据。</p></div>
+    </div>
+    <p class="note"><b>语言偏好说明：</b>偏好保存在当前浏览器（localStorage 键 <code>zlh_language</code>）；登录账号后可在设置页或在引擎快捷切换中随时更改。中文页面与英文页面内容一一对应。</p>
   </section>
 
   <section id="scenes" class="wrap">
     <p class="sec-h">SCENES</p>
-    <h2>三类典型场景</h2>
-    <div class="grid g3">
+    <h2>四类典型场景</h2>
+    <div class="grid g2">
       <div class="card scene"><b>第一次来：先把第一件事做完</b><p>入驻完成页直接承接「首次上手进度 + 首任务」，不需要自己找功能入口；填两句现状就能拿到第一份行动计划。</p></div>
       <div class="card scene"><b>手里有具体任务：生成可确认的办事卡</b><p>在工作台填写任务与背景，由任务内 AI 小队生成办事卡草案；逐项确认采纳后进入成果库，进度同步推进。</p></div>
-      <div class="card scene"><b>第二次回来：从成果继续，不用重来</b><p>打开「我的成果」查看已采纳内容，点「基于此新建」自动带入上一版背景；下一步任务流告诉你今天先做哪一步。</p></div>
+      <div class="card scene"><b>只有一句话想法：用创业陪跑拆成方案</b><p>输入一句目标，生成 8 个模块的可编辑方案与 12 席任务卡；缺的字段标「待补证」，不编造客户、收入或市场规模。</p></div>
+      <div class="card scene"><b>第二次回来 / 英文团队加入：从成果继续</b><p>打开「我的成果」查看已采纳内容，点「基于此新建」自动带入上一版背景；英文模式一键切换，团队与海外伙伴可直接阅读界面。</p></div>
     </div>
   </section>
 
@@ -168,8 +196,9 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
     <h2>真实与边界</h2>
     <ul class="clean">
       <li><b>默认本机免费引擎优先，零费用可用。</b>需要更强模型时，界面会先明示费用与消耗，不偷偷扣费。</li>
-      <li><b>没有数据，就显示真实空态。</b>不用假数字、假列表填充界面；页面上的每个数都可以溯源。</li>
+      <li><b>没有数据，就显示真实空态。</b>不用假数字、假列表填充界面；能力与状态均来自真实接口、真实记录。</li>
       <li><b>AI 输出是参考草案。</b>对外发布、交易、签约与承诺由用户确认；不承诺收益，不编造用户数、收入、融资或排名。</li>
+      <li><b>平台角色边界。</b>平台提供信息撮合与流程工具服务，不托管资金、不提供履约担保、不代办结算；合作双方另行签署书面协议并自行结算。</li>
       <li><b>持续迭代中。</b>上述能力已在公测公网入口上线；若打开后仍看到旧界面，请刷新页面或重新扫码进入。</li>
     </ul>
   </section>
@@ -186,6 +215,12 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
           <a class="contact-link" href="mailto:1204776001@qq.com">
             <span><small>邮箱</small><b>1204776001@qq.com</b></span><em>发邮件 ↗</em>
           </a>
+          <a class="contact-link" href="https://github.com/yjw0806/YAN99999/issues" target="_blank" rel="noopener">
+            <span><small>问题反馈</small><b>GitHub Issues</b></span><em>去留言 ↗</em>
+          </a>
+          <a class="contact-link" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1" target="_blank" rel="noopener">
+            <span><small>立即体验</small><b>星耀枢纽公测入口</b></span><em>进入公测 ↗</em>
+          </a>
         </div>
       </div>
       <div class="contact-card qr-card">
@@ -200,10 +235,10 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
   <div class="foot">
     <span>星耀枢纽 · STELLAR HUB ｜ 把 AI 扣进现实 ｜ 本页不收集任何个人信息</span>
     <span>
+      <a href="./en/" hreflang="en" lang="en">English Version</a> ·
       <a href="https://github.com/yjw0806/YAN99999" target="_blank" rel="noopener">GitHub 公开仓库</a> ·
-      <a href="https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3" target="_blank" rel="noopener">数据可控落地页</a> ·
-      <a href="https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html" target="_blank" rel="noopener">长文页</a> ·
-      页面更新：2026-12-18（公测入口与链接已更新）
+      <a href="./first-minute.html">入驻第一分钟指南</a> ·
+      页面更新：2026-12-19（中英文双语版）
     </span>
   </div>
 </footer>
