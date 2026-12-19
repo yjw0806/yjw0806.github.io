@@ -1,42 +1,53 @@
-# 星耀枢纽（STELLAR HUB）
+# 星耀枢纽（STELLAR HUB）· 中文版
 
-> 把 AI 扣进现实 —— 面向一人公司、独立开发者与小团队的 AI 落地工作台。
-> 公网主页：https://yjw0806.github.io/
-> GitHub 公开仓库：https://github.com/yjw0806/YAN99999
-> 公测落地页：https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3
-> 公测入口（最新带 sharecode）：https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1
+> 把 AI 扣进现实 —— 面向一人公司、独立开发者与小团队的 AI 联合运营与落地工作台。
+
+- **中文版主页**：<https://yjw0806.github.io/>
+- **English landing page**：<https://yjw0806.github.io/en/>
+- **入驻第一分钟指南（中文）**：<https://yjw0806.github.io/first-minute.html>
+- **First-minute guide (English)**：<https://yjw0806.github.io/en/first-minute.html>
+- **公测入口（最新带 sharecode）**：<https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
+- **数据可控落地页**：<https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3>
+- **长文页《你的数据，得能带走、能核对》**：<https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html>
+- **GitHub 公开仓库 / Issues**：<https://github.com/yjw0806/YAN99999> ｜ <https://github.com/yjw0806/YAN99999/issues>
 
 ## 它解决什么问题
-很多 AI 工具注册完只剩一个输入框。星耀枢纽在入驻后直接给出首个可完成任务《我的第一份行动计划》，任务内 AI 小队三阶段生成可确认的办事卡草案，确认采纳后自动进入「我的成果」，并通过「下一步任务流」和「基于此新建」承接下一次使用。公测支持邮箱 / 短信验证码登录注册，注册即开专属云存储；并内置渠道归因与推广监测，能按渠道追踪访问与线索。
 
-## 核心模块
-- 首次上手进度：4 步进度卡（入驻 → 首个计划 → 计划步骤 → 首份成果）
-- 首任务《我的第一份行动计划》：填入目标与现状，立即生成可执行行动草案
-- 下一步任务流：根据当前进度持续推荐下一步
-- 任务内 AI 小队与办事卡：三阶段生成办事卡草案，用户确认采纳后进入成果库
-- 我的成果与复用中心：集中查看真实成果，一键「基于此新建」自动预填
-- 全链路状态反馈与流失补救：实时进度刷新、失败提示与首次流失补救
-- 邮箱 / 短信登录注册：验证码登录注册，配合账号级隔离与设备管理
-- 专属云存储：注册即开通，默认 200MB / 账号、单文件上限 20MB
-- 渠道归因与推广监测：朋友圈、社群、公众号、小红书、知乎、GitHub、种子用户私信及自定义渠道的专属归因链接 / 二维码，按日 / 周汇总效果
+很多 AI 工具注册完只剩一个输入框。星耀枢纽在入驻后直接给出首个可完成任务《我的第一份行动计划》，任务内 AI 小队三阶段生成可确认的办事卡草案，确认采纳后自动进入「我的成果」，并通过「下一步任务流」和「基于此新建」承接下一次使用。公测支持邮箱 / 短信验证码登录注册，注册即开专属云存储（默认 200MB / 账号，单文件 20MB），并内置渠道归因与推广监测。
 
-## 关键页面
-- 公开展示主页：https://yjw0806.github.io/
-- 入驻第一分钟完整指南：https://yjw0806.github.io/first-minute.html
-- 公测落地页（数据可控）：https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3
-- 长文页《你的数据，得能带走、能核对》：https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html
-- 公测入口（最新带 sharecode）：https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1
+## 核心能力（2026-12-19 口径）
+
+- 全站中英文语言系统：首次进入先选「中文 / English」，未选择前不进入主界面；选择后写入 `zlh_language` 并在后续访问沿用；星域引擎用户名上方与用户菜单顶部均可快捷切换。
+- 首次上手进度：4 步进度卡（入驻 → 首个计划 → 计划步骤 → 首份成果）。
+- 首任务《我的第一份行动计划》：填入目标与现状，立即生成可执行行动草案。
+- 下一步任务流：根据当前进度持续推荐下一步。
+- 任务内 AI 小队与办事卡：三阶段生成办事卡草案，用户确认采纳后进入成果库。
+- 我的成果与复用中心：集中查看真实成果，一键「基于此新建」自动预填。
+- 全链路状态反馈与流失补救：实时进度刷新、失败提示与首次流失补救。
+- 创业陪跑：一句话目标生成 8 个模块可编辑方案，12 席编队按依赖推进任务卡。
+- 大智汇AI：多模型对话、工具调用与分屏对比；默认本机免费引擎优先，切换付费模型前明示费用。
+- 联合运营与资金台账：联营项目、任务市场、协议签署、收益核算与分佣结算单。
+- 减页不减功能：图像工坊 / 应用生成器 / 跨境工具 / 外部 AI 工具合并为「创作工具」四页签；Profile 与我的星辰、政策资讯与民生服务、资金三账户页签分别合并；旧路由保留重定向，独立 `/launch` 保留。
+- 邮箱 / 短信登录注册、专属云存储、渠道归因与推广监测。
 
 ## 真实与边界
-- 默认本机免费引擎优先；付费模型先明示费用。
-- 无数据时显示真实空态，不使用虚假数据填充。
+
+- 默认本机免费引擎优先；付费模型先明示费用，不偷偷扣费。
+- 无数据时显示真实空态；不生成虚假数据，不用假数字填充界面。
 - AI 输出默认是参考草案；对外发布、交易、签约与承诺由用户确认；不承诺收益，不编造用户数、收入、融资或排名。
 - 平台仅提供信息撮合与流程工具服务，不托管资金、不提供履约担保、不代办结算。
-- 上述能力已在公测公网入口上线；如打开后仍看到旧界面，请刷新页面或重新进入。
+- 英文模式下用户昵称、输入内容、AI 正文与真实业务记录保持原文，不篡改数据。
 
-## 联系方式
+## 联系与加入
+
 - 邮箱：1204776001@qq.com
-- 微信群：星耀枢纽交流群（二维码 12 月 25 日前有效，失效请改用邮箱联系）
-- 微信群二维码图片：https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7
-- GitHub：https://github.com/yjw0806/YAN99999
-- GitHub Issues：https://github.com/yjw0806/YAN99999/issues
+- 微信群：扫码加入「星耀枢纽」交流群（二维码 12 月 25 日前有效，失效请用邮箱联系）
+- 微信群二维码：<https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7>
+
+## 推广页源文件
+
+- `index.html` → 中文版主页
+- `en/index.html` → 英文版主页
+- `first-minute.html` / `en/first-minute.html` → 中文 / 英文入驻指南
+- `llms.txt`、`sitemap.xml` → 双语索引与站点地图
+- 更新：2026-12-19
