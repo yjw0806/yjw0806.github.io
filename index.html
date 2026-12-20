@@ -72,6 +72,14 @@ ul.clean b{color:var(--tx)}
 .demo-video{width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);display:block;background:#040917;margin-top:16px}
 .video-meta{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;font-size:12.5px;color:var(--tx3);margin-top:10px}
 .video-foot{font-size:12.5px;color:var(--tx3);margin:12px 0 0}
+.video-shell{position:relative;margin-top:16px;border-radius:14px;overflow:hidden}
+.video-shell .demo-video{margin-top:0}
+.play-cta{position:absolute;inset:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:24px;border:0;cursor:pointer;color:#fff;text-align:center;background:linear-gradient(180deg,rgba(4,9,23,.12),rgba(4,9,23,.56));border-radius:14px}
+.play-cta:hover{background:linear-gradient(180deg,rgba(4,9,23,.06),rgba(4,9,23,.44))}
+.play-icon{display:inline-flex;align-items:center;justify-content:center;width:74px;height:74px;padding-left:4px;border-radius:50%;font-size:26px;background:linear-gradient(135deg,var(--acc),#8b7dff);box-shadow:0 12px 40px rgba(124,156,255,.55)}
+.play-cta strong{font-size:clamp(18px,3vw,26px);font-weight:850;letter-spacing:-.2px;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.play-cta small{font-size:13px;color:#dbe4ff;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+@media(max-width:700px){.play-icon{width:56px;height:56px;font-size:20px}.play-cta{padding:14px;gap:4px}.play-cta small{font-size:11.5px}}
 .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:20px}
 .contact-card{padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025))}
 .contact-card h3{font-size:19px;margin-bottom:8px;font-weight:800}
@@ -92,6 +100,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
 @media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.nav nav{display:none}.g3,.g2,.contact-grid{grid-template-columns:1fr}.wrap{padding-top:40px}.nav{padding:12px 16px}.lead{font-size:15.5px}.btn{flex:1;text-align:center}.foot{display:block}.foot span{display:block;margin-bottom:8px}.contact-card{padding:20px}.contact-link{flex-direction:column;align-items:flex-start;gap:4px}}
 </style>
+<script src="./assets/attr-forward.js" defer></script>
 </head>
 <body>
 <header>
@@ -113,10 +122,18 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
   <section class="wrap">
     <span class="kicker"><i></i> v3.0.0 公测 · 把 AI 扣进现实</span>
     <h1>不是多一个 AI 聊天框，<small>而是一套能落地的 AI 创业运营闭环</small></h1>
-    <p class="lead"><b>星耀枢纽做的是一件对用户负责的事：把 AI 从「给建议」推进到「陪你验证、执行、交付」。</b>先核算启动成本、工时、毛利与 7 天付费验证，再拆成可执行步骤；AI 给参考草案，人确认后才执行；缺信息标「待补证」，没有数据就显示真实空态；默认本机免费模型，付费能力明示按量计费。面向一人公司、独立开发者、小团队与返乡创业者。</p>
+    <p class="lead"><b>先算账，再谈想法：</b>先核算启动成本、工时、毛利与 7 天付费验证，再拆成可执行步骤；AI 给参考草案，人确认后才执行；缺信息标「待补证」，没有数据就显示真实空态；默认本机免费模型。面向一人公司、独立开发者、小团队与返乡创业者。</p>
+    <div class="video-card" id="demo-video">
+      <span class="video-tag"><i></i> 76.5 秒 · 完整开场动画 + 5 个真实功能界面 · 原创合成配乐</span>
+      <div class="video-shell">
+        <video class="demo-video" id="demoVideo" controls playsinline preload="none" poster="https://aka.doubaocdn.com/s/LtDUVkjwVa" width="1600" height="900"><source src="https://aka.doubaocdn.com/s/nHo9gLUYkJ" type="video/mp4">你的浏览器不支持 HTML5 视频播放。<a href="https://aka.doubaocdn.com/s/nHo9gLUYkJ">下载中文版视频（MP4，约 23 MB）</a>。</video>
+        <button class="play-cta" type="button" onclick="this.style.display='none';document.getElementById('demoVideo').play()"><span class="play-icon">▶</span><strong>76 秒看懂星耀枢纽</strong><small>完整开场动画 · 5 个真实功能界面 · 点击播放</small></button>
+      </div>
+      <div class="video-meta"><span>中文版 · 76.5 秒 · 1920×1080 · 25fps</span><span><a href="https://aka.doubaocdn.com/s/k2Bm3WHDnN" target="_blank" rel="noopener">中文字幕 SRT ↗</a> · <a href="https://aka.doubaocdn.com/s/NECIVBE8OY" target="_blank" rel="noopener">English version (75.1s) ↗</a> · <a href="https://aka.doubaocdn.com/s/43RSmxXbXp" target="_blank" rel="noopener">English SRT ↗</a></span></div>
+      <p class="video-foot">视频开头完整保留星耀枢纽开场动画：粒子汇聚成标题 → 碎裂 → 星环 → 星系。正片包含「为什么是星耀枢纽」「五步 AI 创业运营闭环」两张信息卡，以及创业陪跑、创业想法库、AI 原生联营、联合运营工作台、大智汇 AI 五段真实界面。全部为真实登录界面录制；演示输入仅用于展示，没有预置虚假客户、收入或市场规模；录制过程只做只读浏览、展开菜单与文字输入，没有点击生成、提交、发送或调用付费 API。</p>
+    </div>
     <div class="btns">
-      <a class="btn p" href="#demo-video">看新版完整演示视频 ↓</a>
-      <a class="btn" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">进入公测 ↗</a>
+      <a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">进入公测 ↗</a>
       <a class="btn" href="./articles/v3-8-modules.html">阅读完整图文说明 ↗</a>
       <a class="btn" href="./first-minute.html">1 分钟指南 ↗</a>
     </div>
@@ -129,17 +146,6 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
       <span class="pill">中文 / English 双语</span>
     </div>
     <p class="note"><b>先说清楚边界：</b>AI 输出是参考草案，不是收益承诺；平台不托管资金、不提供履约担保、不代办结算。对外发布、签约、交易与承诺由你本人确认后再执行。</p>
-  </section>
-
-  <section id="demo-video" class="wrap">
-    <p class="sec-h">NEW DEMO · 2026-12-20</p>
-    <h2>先看视频：完整开场动画 + 5 段真实产品界面</h2>
-    <div class="video-card">
-      <span class="video-tag"><i></i> 76.5 秒 · 完整开场动画 + 真实界面录屏 · 原创合成配乐</span>
-      <video class="demo-video" controls playsinline preload="metadata" poster="https://aka.doubaocdn.com/s/LtDUVkjwVa" width="1600" height="900"><source src="https://aka.doubaocdn.com/s/nHo9gLUYkJ" type="video/mp4">你的浏览器不支持 HTML5 视频播放。<a href="https://aka.doubaocdn.com/s/nHo9gLUYkJ">下载中文版视频（MP4，约 23 MB）</a>。</video>
-      <div class="video-meta"><span>中文版 · 76.5 秒 · 1920×1080 · 25fps · 原创合成配乐</span><span><a href="https://aka.doubaocdn.com/s/k2Bm3WHDnN" target="_blank" rel="noopener">中文字幕 SRT ↗</a> · <a href="https://aka.doubaocdn.com/s/NECIVBE8OY" target="_blank" rel="noopener">English version (75.1s) ↗</a> · <a href="https://aka.doubaocdn.com/s/43RSmxXbXp" target="_blank" rel="noopener">English SRT ↗</a></span></div>
-      <p class="video-foot">视频开头完整保留星耀枢纽开场动画：粒子汇聚成标题 → 碎裂 → 星环 → 星系。正片包含「为什么是星耀枢纽」「五步 AI 创业运营闭环」两张信息卡，以及创业陪跑、创业想法库、AI 原生联营、联合运营工作台、大智汇 AI 五段真实界面。全部为真实登录界面录制；演示输入仅用于展示，没有预置虚假客户、收入或市场规模；录制过程只做只读浏览、展开菜单与文字输入，没有点击生成、提交、发送或调用付费 API。</p>
-    </div>
   </section>
 
   <section id="why" class="wrap">
