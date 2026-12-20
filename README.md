@@ -19,6 +19,13 @@
 - 更新 `index.html` / `en/index.html` 的 title、description、Open Graph、Twitter Card、JSON-LD `featureList` 与 `llms.txt`；保留 v4.2 中英文演示视频、封面与字幕 CDN 链接。
 - 英文文案同步润色，避免逐字直译，按英文阅读习惯重写平台功能、三步开始、五层系统与边界说明。
 
+## 2026-12-20 v4.4 适合谁、更多真实能力与 FAQ
+
+- 中英文首页新增「适合谁」4 类用户卡片（一人公司/独立创始人、独立开发者/小团队、返乡创业者/本地项目、运营增长与内容负责人）。
+- 新增「更多真实能力」4 张能力卡：返乡生成、12 章创业方法论、分账规则引擎（比例/固定金额/阶梯返利与版本化管理）、全局搜索（功能页、内部记录与 AI 联网搜索）。
+- 中英文主页新增 5 问 FAQ 与 FAQPage 结构化数据；1 分钟指南新增「更多真实能力」小节；完整文章「更多真实能力」章节补充四项能力。
+- 同步更新 `llms.txt` 与 `xingyao-hub/README.md`。
+
 ## 演示视频（v4.2 物料）
 
 - 中文版（76.5 秒，完整开场动画 + 5 段真实产品界面）：<https://aka.doubaocdn.com/s/OMC28wUzRf>（封面 <https://aka.doubaocdn.com/s/j2etOP1Ktn>，字幕 <https://aka.doubaocdn.com/s/TH4KXBz7vZ>）
