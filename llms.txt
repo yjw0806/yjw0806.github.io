@@ -6,8 +6,8 @@
 - **English landing page**：<https://yjw0806.github.io/en/>
 - **中文完整说明**：<https://yjw0806.github.io/articles/v3-8-modules.html>
 - **English full article**：<https://yjw0806.github.io/en/articles/v3-8-modules.html>
-- **新版中文演示视频（76.5 秒，完整开场动画 + 真实界面）**：<https://aka.doubaocdn.com/s/nHo9gLUYkJ>
-- **New English demo video (75.1s, full intro animation + real UI)**：<https://aka.doubaocdn.com/s/NECIVBE8OY>
+- **新版中文演示视频（76.5 秒，完整开场动画 + 真实界面）**：<https://aka.doubaocdn.com/s/OMC28wUzRf>
+- **New English demo video (75.1s, full intro animation + real UI)**：<https://aka.doubaocdn.com/s/hJDBp5zJUE>
 - **1 分钟看懂星耀枢纽（中文指南）**：<https://yjw0806.github.io/first-minute.html>
 - **Stellar Hub in One Minute (English guide)**：<https://yjw0806.github.io/en/first-minute.html>
 - **公测入口（最新带 sharecode）**：<https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
@@ -39,10 +39,10 @@
 
 ## 新版推广视频
 
-- 中文版 76.5 秒，1920×1080，原创合成配乐，中文字幕：<https://aka.doubaocdn.com/s/k2Bm3WHDnN>
-- English 75.1s, 1920×1080, original synthesized music, English SRT: <https://aka.doubaocdn.com/s/43RSmxXbXp>
+- 中文版 76.5 秒，1920×1080，原创合成配乐，中文字幕：<https://aka.doubaocdn.com/s/TH4KXBz7vZ>
+- English 75.1s, 1920×1080, original synthesized music, English SRT: <https://aka.doubaocdn.com/s/xkyI9fQjxZ>
 - 两版开头均为完整星耀枢纽开场动画（粒子汇聚成标题 → 碎裂 → 星环 → 星系），随后是两张信息卡 + 5 段真实产品界面。录制过程包含只读浏览、展开菜单与文字输入；演示输入用于展示字段流程，客户、收入与市场规模等字段保持真实空白。
-- 中文封面：<https://aka.doubaocdn.com/s/LtDUVkjwVa>；English poster: <https://aka.doubaocdn.com/s/tCvVhy6DUI>
+- 中文封面：<https://aka.doubaocdn.com/s/j2etOP1Ktn>；English poster: <https://aka.doubaocdn.com/s/vB6wGy7p37>
 
 ## 工作方式
 
@@ -61,7 +61,7 @@
 - **Landing page**: <https://yjw0806.github.io/en/>
 - **One-minute guide**: <https://yjw0806.github.io/en/first-minute.html>
 - **Full article**: <https://yjw0806.github.io/en/articles/v3-8-modules.html>
-- **Demo video (75.1s, full intro animation + 5 real UI clips)**: <https://aka.doubaocdn.com/s/NECIVBE8OY>
+- **Demo video (75.1s, full intro animation + 5 real UI clips)**: <https://aka.doubaocdn.com/s/hJDBp5zJUE>
 - **Public beta**: <https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
 - **GitHub repository / Issues**: <https://github.com/yjw0806/xingyao-hub>
 
