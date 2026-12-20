@@ -1,137 +1,95 @@
 # 星耀枢纽（STELLAR HUB）· 中文版
 
-
-
 > 一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统 —— 把 AI 扣进现实：先用 7 道现实门槛算清成本、工时、毛利与 7 天付费验证，再把目标拆成 8 个可验证模块，按「方向层 → 计划层 → 执行层 → 经营层 → 智能层」五层系统推进到执行、交付与复盘。AI 生成可编辑的参考草案，关键动作由你确认后执行；默认本机免费模型，付费按量明示。
 
-
-
 - **中文版主页**：<https://yjw0806.github.io/>
-
 - **English landing page**：<https://yjw0806.github.io/en/>
-
 - **中文完整说明**：<https://yjw0806.github.io/articles/v3-8-modules.html>
-
 - **English full article**：<https://yjw0806.github.io/en/articles/v3-8-modules.html>
-
 - **新版中文演示视频（76.5 秒，完整开场动画 + 真实界面）**：<https://aka.doubaocdn.com/s/nHo9gLUYkJ>
-
 - **New English demo video (75.1s, full intro animation + real UI)**：<https://aka.doubaocdn.com/s/NECIVBE8OY>
-
-- **入驻第一分钟指南（中文）**：<https://yjw0806.github.io/first-minute.html>
-
-- **First-minute guide (English)**：<https://yjw0806.github.io/en/first-minute.html>
-
+- **1 分钟看懂星耀枢纽（中文指南）**：<https://yjw0806.github.io/first-minute.html>
+- **Stellar Hub in One Minute (English guide)**：<https://yjw0806.github.io/en/first-minute.html>
 - **公测入口（最新带 sharecode）**：<https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
-
 - **GitHub 公开仓库 / Issues**：<https://github.com/yjw0806/xingyao-hub> ｜ <https://github.com/yjw0806/xingyao-hub/issues>
-
-
 
 ## 我们为什么做星耀枢纽
 
-
-
 早期创业者用 AI，常见的卡点是想法与行动之间断掉了：哪句话有证据、今天该做什么、7 天内能不能收到第一笔真实付费，都需要一个清楚的答案。星耀枢纽把 AI 从「给建议」推进到「陪你验证、执行、交付」，面向一人公司、独立开发者、小团队与返乡创业者。
-
-
 
 ## 三条价值原则
 
-
-
 - **方向有依据**：先联网核验公开来源，再用 7 道现实门槛核算启动成本、工时、单位毛利、7 天付费验证、停止条件与合规；通过门槛的方向进入推荐列表。
-
 - **行动有闭环**：一句话目标拆成 8 个可验证模块，按「目标 → 计划 → 人工确认 → 执行 → 交付 → 洞察」推进；输出可编辑、可确认、可追踪，信息不足时标注「待补证」，当前无记录时显示真实空态。
-
 - **成本有边界**：默认本机免费模型，支持本地知识库与工具调用；付费能力明示费用、按量计费，切换前提示。
-
-
 
 ## 三步开始
 
-
-
 1. **写下第一句话**：用一句话描述想做的生意或想解决的问题，创业陪跑生成 8 个模块草案。
-
 2. **核对现实与草案**：查看 7 道现实门槛的核算结果、公开来源和 8 个模块草案，缺信息标「待补证」。
-
 3. **确认并推进交付**：选定模块和计划，确认后创建任务，在联合运营工作台跟踪待办、成果与结算记录。
-
-
 
 ## 五层系统（视频内「五步 AI 创业运营闭环」信息卡与五层能力逐项对应）
 
-
-
 1. **方向层 · 选方向 · 创业想法库**：联网核验公开来源 + 现实门槛硬核算（启动成本、工时、单位毛利、7 天付费验证、停止条件、合规）；通过 7 道门槛的方向进入推荐列表，引用记录与核算记录分开呈现，带核算记录的内容标记「已核验」。
-
 2. **计划层 · 拆行动 · 创业陪跑工作台**：一句话目标拆成 8 个可验证模块（创业诊断、机会雷达、客户验证、定位与主张、MVP 设计、获客实验、增长复盘、财务与联营），信息不足时标注「待补证」。
-
 3. **执行层 · 推执行 · AI 原生联营工作台**：目标 → 计划 → 人工确认 → 执行 → 交付 → 洞察；计划经你人工确认后创建任务，每一步都能回看依据、修改草案。
-
 4. **经营层 · 管经营 · 联合运营工作台**：联营项目、联合活动、待办、成果与财务结算入口在同一主线，配合六步路径；指标来自真实业务记录，演示账号实测进行中项目 0、待办 3。
-
 5. **智能层 · 控成本 · 大智汇 AI**：默认本机免费模型，支持本地知识库与工具调用；付费模型明确标注费用和按量计费说明。
-
-
 
 ## 新版推广视频
 
-
-
 - 中文版 76.5 秒，1920×1080，原创合成配乐，中文字幕：<https://aka.doubaocdn.com/s/k2Bm3WHDnN>
-
 - English 75.1s, 1920×1080, original synthesized music, English SRT: <https://aka.doubaocdn.com/s/43RSmxXbXp>
-
 - 两版开头均为完整星耀枢纽开场动画（粒子汇聚成标题 → 碎裂 → 星环 → 星系），随后是两张信息卡 + 5 段真实产品界面。录制过程包含只读浏览、展开菜单与文字输入；演示输入用于展示字段流程，客户、收入与市场规模等字段保持真实空白。
-
 - 中文封面：<https://aka.doubaocdn.com/s/LtDUVkjwVa>；English poster: <https://aka.doubaocdn.com/s/tCvVhy6DUI>
-
-
 
 ## 工作方式
 
-
-
 - 7 天付费验证需要真实联系客户并收到真实付费；7 道现实门槛帮你提前算清成本、工时、毛利与合规。
-
 - 页面数据取自真实业务记录；当前无记录时显示真实空态。
-
 - 默认本机免费引擎；付费模型先明示费用与按量计费，再切换。
-
 - AI 输出作为可编辑的参考草案，配合客户访谈、法务、财务与投资等专业意见使用；对外发布、签约、交易与承诺由你确认后执行。
-
 - 平台提供信息撮合与流程工具服务；资金托管、履约担保与结算由交易各方自行安排。
-
 - 英文模式下用户昵称、输入内容、AI 正文与真实业务记录保持原文，页面数据与记录一致。
 
 
+## English overview
+
+**Stellar Hub** turns one goal into an AI venture operating system built to validate, confirm and review every step. Run seven reality gates on startup cost, work hours, unit gross profit and 7-day paid validation, turn the goal into eight verifiable modules, then move through five layers: direction, planning, execution, operations and intelligence. AI produces editable reference drafts; key actions run after your confirmation; local free models are the default and paid models show cost and per-use billing before you switch.
+
+- **Landing page**: <https://yjw0806.github.io/en/>
+- **One-minute guide**: <https://yjw0806.github.io/en/first-minute.html>
+- **Full article**: <https://yjw0806.github.io/en/articles/v3-8-modules.html>
+- **Demo video (75.1s, full intro animation + 5 real UI clips)**: <https://aka.doubaocdn.com/s/NECIVBE8OY>
+- **Public beta**: <https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
+- **GitHub repository / Issues**: <https://github.com/yjw0806/xingyao-hub>
+
+### Five layers
+
+1. **Direction layer · Startup Ideas**: verifies public sources online, then runs seven reality gates on startup cost, work hours, unit gross profit, 7-day paid validation, stop conditions and compliance.
+2. **Planning layer · Startup Companion**: turns a one-line goal into eight verifiable modules, from startup diagnosis and customer validation to finance & joint operations.
+3. **Execution layer · AI-Native Joint Operations**: goal → plan → human confirmation → execution → delivery → insights; tasks are created after confirmation.
+4. **Operations layer · Joint Operations Workspace**: joint projects, events, to-dos, outcomes and finance/settlement entries in one traceable thread with a six-step path; metrics come from real records.
+5. **Intelligence layer · Dazhihui AI**: local free models by default with a local knowledge base and tool calls; paid models clearly show cost and per-use billing.
+
+### Start in three steps
+
+1. **Write your first sentence**: describe the business or problem in one line; Startup Companion turns it into eight module drafts.
+2. **Review the reality check and drafts**: review the seven reality gates, public sources and eight module drafts; missing facts are marked “to be verified.”
+3. **Confirm and move into delivery**: pick the modules and plan; tasks are created after confirmation and tracked in the Joint Operations Workspace.
 
 ## 联系与加入
 
-
-
 - 邮箱：1204776001@qq.com
-
 - 微信群：扫码加入「星耀枢纽」交流群（二维码 12 月 25 日前有效，失效请用邮箱联系）
-
 - 微信群二维码：<https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7>
-
-
 
 ## 推广页源文件
 
-
-
 - `index.html` → 中文版主页
-
 - `en/index.html` → 英文版主页
-
 - `articles/v3-8-modules.html` / `en/articles/v3-8-modules.html` → 中文 / 英文完整说明
-
-- `first-minute.html` / `en/first-minute.html` → 中文 / 英文入驻指南
-
+- `first-minute.html` / `en/first-minute.html` → 中文 / 英文「1 分钟看懂星耀枢纽」指南
 - `llms.txt`、`sitemap.xml` → 双语索引与站点地图
-
 - 更新：2026-12-20
