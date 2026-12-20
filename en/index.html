@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zhilianhui · Turn AI Into Real Work (Public Beta)</title>
-<meta name="description" content="Zhilianhui (Stellar Hub) is an AI co-operations workspace for one-person companies, indie builders and small teams. Bilingual Chinese/English UI, a 12-seat startup co-pilot, Dazhihui AI, task marketplace, joint projects, agreements &amp; settlement — local free engine first, real data only, full audit trail.">
-<meta property="og:title" content="Zhilianhui · Turn AI Into Real Work">
-<meta property="og:description" content="An AI workspace you can use from day one: first completable task, 12-seat startup co-pilot, bilingual UI and reusable outcomes.">
+<title>Stellar Hub · Not another AI chat box — a practical AI venture-building and operations loop</title>
+<meta name="description" content="Stellar Hub v3.0.0 public beta: check reality first, then break it into action. AI drafts, humans confirm before execution, and local free models are the default. Watch the 75-second demo with the full intro animation and five real product UI clips.">
+<meta property="og:title" content="Stellar Hub · Click AI into reality">
+<meta property="og:description" content="Not another AI chat box. A practical AI venture-building and operations loop: reality first, traceable by default, free-first.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://aka.doubaocdn.com/s/tCvVhy6DUI">
+<meta property="og:video" content="https://aka.doubaocdn.com/s/NECIVBE8OY">
 <link rel="canonical" href="https://yjw0806.github.io/en/">
 <link rel="alternate" hreflang="zh-CN" href="https://yjw0806.github.io/">
 <link rel="alternate" hreflang="en" href="https://yjw0806.github.io/en/">
@@ -19,7 +21,7 @@ html{scroll-behavior:smooth}
 body{font:15px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--tx);background:radial-gradient(1100px 520px at 82% -8%,rgba(124,156,255,.22),transparent 62%),radial-gradient(760px 420px at 8% 8%,rgba(98,230,200,.1),transparent 58%),var(--bg);min-height:100vh}
 a{color:var(--acc);text-decoration:none}
 a:hover{text-decoration:underline}
-header{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.84);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav{max-width:1120px;margin:0 auto;padding:13px 20px;display:flex;align-items:center;gap:18px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;color:var(--tx);white-space:nowrap}
 .dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 0 14px rgba(124,156,255,.9)}
@@ -33,9 +35,9 @@ header{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.82);backdrop-fi
 .wrap{max-width:1120px;margin:0 auto;padding:56px 20px 0}
 .kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;border:1px solid rgba(124,156,255,.35);background:rgba(124,156,255,.1);color:#c9d6ff;font-size:12.5px;font-weight:600}
 .kicker i{width:7px;height:7px;border-radius:50%;background:var(--acc2);box-shadow:0 0 8px var(--acc2)}
-h1{font-size:clamp(38px,7vw,68px);line-height:1.08;letter-spacing:-1.5px;margin:18px 0 10px;font-weight:850}
-h1 small{display:block;margin-top:12px;font-size:clamp(19px,3vw,30px);letter-spacing:-.3px;font-weight:650;color:var(--tx2)}
-.lead{max-width:820px;margin-top:18px;font-size:17px;color:var(--tx2)}
+h1{font-size:clamp(36px,6.2vw,62px);line-height:1.12;letter-spacing:-1.4px;margin:18px 0 10px;font-weight:850}
+h1 small{display:block;margin-top:14px;font-size:clamp(18px,2.8vw,28px);letter-spacing:-.3px;font-weight:650;color:var(--tx2)}
+.lead{max-width:860px;margin-top:18px;font-size:17px;color:var(--tx2)}
 .lead b{color:var(--tx)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{padding:12px 20px;border-radius:12px;font-weight:750;font-size:15px;border:1px solid var(--line);color:var(--tx);background:rgba(255,255,255,.04)}
@@ -45,28 +47,31 @@ h1 small{display:block;margin-top:12px;font-size:clamp(19px,3vw,30px);letter-spa
 .pill{padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--tx2);font-size:12.5px}
 .sec-h{margin-top:16px;font-size:12px;font-weight:800;letter-spacing:2.2px;color:var(--acc)}
 h2{font-size:clamp(24px,4vw,36px);line-height:1.25;letter-spacing:-.5px;margin:8px 0 10px;font-weight:800}
-.sub{max-width:820px;color:var(--tx2);margin-bottom:24px}
+.sub{max-width:860px;color:var(--tx2);margin-bottom:24px}
 .grid{display:grid;gap:14px}
-.g4{grid-template-columns:repeat(4,1fr)}
 .g3{grid-template-columns:repeat(3,1fr)}
 .g2{grid-template-columns:repeat(2,1fr)}
 .card{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:var(--radius);padding:20px}
 .card h3{font-size:16px;margin-bottom:8px;font-weight:780}
 .card p{font-size:13.5px;color:var(--tx2)}
-.tag{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:rgba(98,230,200,.12);color:var(--acc2);font-size:11px;font-weight:700;vertical-align:middle;white-space:nowrap}
-.steps{counter-reset:s;display:grid;gap:14px}
+.card img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin-bottom:12px;display:block}
+.num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:11px;font-weight:850;font-size:15px;color:#071022;background:linear-gradient(135deg,var(--acc),var(--acc2));margin-bottom:10px}
+.steps{counter-reset:s;display:grid;gap:12px}
 .step{position:relative;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 18px 18px 16px;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:var(--radius)}
 .step:before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:850;font-size:17px;color:#071022;background:linear-gradient(135deg,var(--acc),var(--acc2))}
 .step b{display:block;font-size:16px;margin-bottom:4px}
 .step span{font-size:13.5px;color:var(--tx2)}
 .note{margin-top:18px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,212,121,.3);background:rgba(255,212,121,.07);color:#f3e2b8;font-size:13.5px}
-.note code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:#ffe7b0}
 ul.clean{list-style:none;display:grid;gap:11px;margin-top:4px}
 ul.clean li{position:relative;padding-left:22px;color:var(--tx2);font-size:14px}
 ul.clean li:before{content:"";position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
 ul.clean b{color:var(--tx)}
-.scene b{display:block;font-size:15px;margin-bottom:6px;color:var(--tx)}
-.scene p{font-size:13.5px;color:var(--tx2)}
+.video-card{margin-top:0;padding:clamp(16px,3vw,24px);border-radius:var(--radius);border:1px solid rgba(98,230,200,.32);background:linear-gradient(180deg,rgba(98,230,200,.085),rgba(124,156,255,.05))}
+.video-tag{display:inline-flex;align-items:center;gap:8px;padding:5px 11px;border-radius:999px;border:1px solid rgba(98,230,200,.35);background:rgba(98,230,200,.1);color:#c9f5e9;font-size:12px;font-weight:650}
+.video-tag i{width:7px;height:7px;border-radius:50%;background:var(--acc2);box-shadow:0 0 8px var(--acc2)}
+.demo-video{width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);display:block;background:#040917;margin-top:16px}
+.video-meta{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;font-size:12.5px;color:var(--tx3);margin-top:10px}
+.video-foot{font-size:12.5px;color:var(--tx3);margin:12px 0 0}
 .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:20px}
 .contact-card{padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025))}
 .contact-card h3{font-size:19px;margin-bottom:8px;font-weight:800}
@@ -84,152 +89,127 @@ ul.clean b{color:var(--tx)}
 footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;color:var(--tx3);font-size:12.5px}
 .foot{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
 .foot a{color:var(--tx2)}
-@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:760px){.nav nav{display:none}.g4,.g3,.g2,.contact-grid{grid-template-columns:1fr}.wrap{padding-top:40px}.nav{padding:12px 16px}.lead{font-size:15.5px}.btn{flex:1;text-align:center}.foot{display:block}.foot span{display:block;margin-bottom:8px}.contact-card{padding:20px}.contact-link{flex-direction:column;align-items:flex-start;gap:4px}}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.nav nav{display:none}.g3,.g2,.contact-grid{grid-template-columns:1fr}.wrap{padding-top:40px}.nav{padding:12px 16px}.lead{font-size:15.5px}.btn{flex:1;text-align:center}.foot{display:block}.foot span{display:block;margin-bottom:8px}.contact-card{padding:20px}.contact-link{flex-direction:column;align-items:flex-start;gap:4px}}
 </style>
 </head>
 <body>
 <header>
   <div class="nav">
-    <a class="brand" href="#top"><span class="dot"></span>Zhilianhui <small>STELLAR HUB</small></a>
+    <a class="brand" href="#top"><span class="dot"></span>Stellar Hub <small>星耀枢纽</small></a>
     <nav aria-label="Page navigation">
-      <a href="#first">First Minute</a>
-      <a href="#updates">What's New</a>
-      <a href="#modules">Capabilities</a>
-      <a href="#language">Bilingual</a>
-      <a href="#scenes">Scenarios</a>
-      <a href="#boundary">Honesty</a>
+      <a href="#demo-video">New demo</a>
+      <a href="#why">Why</a>
+      <a href="#loop">Five-step loop</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#boundary">Boundaries</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="lang-link" href="https://yjw0806.github.io/" hreflang="zh-CN" lang="zh-CN">中文</a>
-    <a class="cta-sm" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1" target="_blank" rel="noopener">Join Beta ↗</a>
+    <a class="cta-sm" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">Join Beta ↗</a>
   </div>
 </header>
 <main id="top">
   <section class="wrap">
-    <span class="kicker"><i></i> Public Beta · Turn AI Into Real Work</span>
-    <h1>Zhilianhui<small>An AI co-operations workspace you can use from day one — fewer detours, more delivered.</small></h1>
-    <p class="lead"><b>Turn AI into real work.</b> Zhilianhui is an AI co-operations workspace for one-person companies, indie builders and small teams. New accounts get a first completable task, <i>My First Action Plan</i>. The in-task AI team drafts action cards you can review and accept, and accepted cards flow into <i>My Outcomes</i> for reuse. Startup Co-pilot turns a one-line goal into an editable 8-module plan with 12 specialized seats executing by dependency order. The entire site works in Chinese and English, with a language picker on first visit.</p>
+    <span class="kicker"><i></i> v3.0.0 Public Beta · Click AI into reality</span>
+    <h1>Not another AI chat box.<small>A practical AI venture-building and operations loop.</small></h1>
+    <p class="lead"><b>Stellar Hub does one thing we can stand behind: it moves AI from “giving advice” to “helping you validate, execute and deliver.”</b> Check startup cost, work hours, unit gross profit and 7-day paid validation first, then break the goal into executable steps. AI drafts; humans confirm before execution. Missing facts are marked “to be verified”; no data means an honest empty state. Local free models are the default, and paid capabilities show their costs per use. Built for solo founders, indie developers, small teams and returning-home entrepreneurs.</p>
     <div class="btns">
-      <a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1" target="_blank" rel="noopener">Join the beta — claim your first action plan ↗</a>
-      <a class="btn" href="./first-minute.html">Read the first-minute guide ↗</a>
+      <a class="btn p" href="#demo-video">Watch the new full demo ↓</a>
+      <a class="btn" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">Join the beta ↗</a>
+      <a class="btn" href="./articles/v3-8-modules.html">Read the full article ↗</a>
+      <a class="btn" href="./first-minute.html">1-minute guide ↗</a>
     </div>
     <div class="pills" aria-label="Core value">
-      <span class="pill">First completable task</span>
-      <span class="pill">12-seat startup co-pilot</span>
-      <span class="pill">Dazhihui AI</span>
-      <span class="pill">Reusable outcomes</span>
-      <span class="pill">Chinese / English UI</span>
+      <span class="pill">Full intro animation</span>
+      <span class="pill">Real product UI recording</span>
+      <span class="pill">Hard reality checks</span>
+      <span class="pill">Traceable · confirmable</span>
       <span class="pill">Local free engine first</span>
-      <span class="pill">Real data · full audit trail</span>
+      <span class="pill">Chinese / English UI</span>
     </div>
-    <div style="display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap">
-      <img src="https://aka.doubaocdn.com/s/7BcRYZxvzK" alt="QR code for the Zhilianhui public beta" width="112" height="112" style="border-radius:12px;border:1px solid var(--line);background:#fff;padding:4px">
-      <span style="font-size:13.5px;color:var(--tx2);line-height:1.7">Scan to open the beta on your phone<br>Email / SMS verification sign-in · language picker on first visit</span>
+    <p class="note"><b>Boundaries first:</b> AI output is a reference draft, not a revenue promise. The platform does not hold funds, guarantee fulfillment or handle settlements. Publishing, contracts, transactions and commitments are confirmed by you.</p>
+  </section>
+
+  <section id="demo-video" class="wrap">
+    <p class="sec-h">NEW DEMO · DEC 20, 2026</p>
+    <h2>Watch first: the full intro animation + 5 real product UI clips</h2>
+    <div class="video-card">
+      <span class="video-tag"><i></i> 75.1 sec · full intro animation + real UI recording · original synthesized music</span>
+      <video class="demo-video" controls playsinline preload="metadata" poster="https://aka.doubaocdn.com/s/tCvVhy6DUI" width="1600" height="900"><source src="https://aka.doubaocdn.com/s/NECIVBE8OY" type="video/mp4">Your browser does not support HTML5 video. <a href="https://aka.doubaocdn.com/s/NECIVBE8OY">Download the English video (MP4, ~21.5 MB)</a>.</video>
+      <div class="video-meta"><span>English version · 75.1 sec · 1920×1080 · 25fps · original synthesized music</span><span><a href="https://aka.doubaocdn.com/s/43RSmxXbXp" target="_blank" rel="noopener">English SRT ↗</a> · <a href="https://aka.doubaocdn.com/s/nHo9gLUYkJ" target="_blank" rel="noopener">中文版（76.5 秒）↗</a> · <a href="https://aka.doubaocdn.com/s/k2Bm3WHDnN" target="_blank" rel="noopener">中文字幕 ↗</a></span></div>
+      <p class="video-foot">The video opens with the complete Stellar Hub intro animation: particles gather into the title, dissolve into a ring and light up the galaxy. The main film includes two explainer cards—Why Stellar Hub and the five-step AI venture loop—followed by five real UI clips: Startup Companion, Startup Ideas, AI-Native Joint Operations, the Joint Operations Workspace and Dazhihui AI. Every frame is recorded on the real, signed-in product UI. Demo input is for illustration only; no fake customers, revenue or market size are pre-filled. Recording only does read-only browsing, opening menus and typing demo input—no generate, submit, send or paid API call was triggered.</p>
     </div>
   </section>
 
-  <section id="first" class="wrap">
-    <p class="sec-h">FIRST MINUTE</p>
-    <h2>What happens in your first minute after signing up</h2>
-    <p class="sub">You don't just read a feature tour. You finish one small thing in four steps: write down a goal → get your first task → accept the output → start from it again.</p>
+  <section id="why" class="wrap">
+    <p class="sec-h">WHY STELLAR HUB</p>
+    <h2>Why we built Stellar Hub</h2>
+    <p class="sub">Many AI tools end with a closed tab: the advice sounds right, yet you still do not know which claim has evidence, what to do today, or whether a real customer will pay within seven days. Stellar Hub moves AI from advice to validation, execution and delivery, guarded by three rules.</p>
+    <div class="grid g3">
+      <div class="card"><span class="num">01</span><h3>Reality first</h3><p>Startup cost, work hours, unit gross profit and 7-day paid validation are checked before an idea is shown. Directions that do not add up or lack evidence are rejected, not recommended. The reality check is a filter, not a guarantee of success.</p></div>
+      <div class="card"><span class="num">02</span><h3>Traceable by default</h3><p>Outputs stay editable, confirmable and auditable. Missing facts are marked “to be verified.” We do not invent customers, revenue or market size, and an empty state stays empty.</p></div>
+      <div class="card"><span class="num">03</span><h3>Free-first</h3><p>Local free models are the default. Paid capabilities show costs clearly and bill per use—no silent charges, no fake frontier labels. You are told before switching to a paid model.</p></div>
+    </div>
+  </section>
+
+  <section id="loop" class="wrap">
+    <p class="sec-h">THE OPERATING LOOP</p>
+    <h2>The five-step loop: how Stellar Hub helps you build and operate with AI</h2>
+    <p class="sub">Five connected steps in the order a venture actually happens—from choosing a direction to delivering results. Every step can be traced, revised as a draft and confirmed.</p>
     <div class="steps">
-      <div class="step"><div><b>Describe the goal and the blocker → get "My First Action Plan"</b><span>Fill in one sentence about what you want to accomplish and where you are stuck, and immediately receive an actionable draft. All AI output is labeled as a reference draft.</span></div></div>
-      <div class="step"><div><b>In-task AI team → 3-stage action card draft</b><span>The same task is broken down in stages covering decomposition, execution steps and cautions. The result is a reviewable action card, not a chat thread that disappears.</span></div></div>
-      <div class="step"><div><b>Accept → saved to "My Outcomes"</b><span>Once you accept, the action card enters your outcomes library and onboarding progress updates in real time (4-step tracker: join → first plan → plan steps → first outcome).</span></div></div>
-      <div class="step"><div><b>Start from this → a reusable next step</b><span>In the Outcomes &amp; Reuse Center, click "Start from this" to pre-fill the previous version's task and context, and move straight to the next version or order.</span></div></div>
-    </div>
-    <p class="note"><b>Human-in-the-loop boundary:</b> AI-generated action plans and action cards are reference drafts. Publishing, transactions, contracts and commitments are executed only after you confirm them.</p>
-  </section>
-
-  <section id="updates" class="wrap">
-    <p class="sec-h">WHAT'S NEW · DEC 19, 2026</p>
-    <h2>New in this release: one language setting across the site, fewer pages without fewer features</h2>
-    <p class="sub">Beyond smoothing the first minute, we made the product easier to understand, easier to navigate, safer to store data in, and fully traceable. Merged entries keep all legacy links working.</p>
-    <div class="grid g3">
-      <div class="card"><h3>Chinese / English across the site <span class="tag">Pick on first visit</span></h3><p>First-time visitors choose Chinese or English before entering the main UI. The preference is saved and reused on later visits. Interface copy, prompts and the Stellar Engine intro switch together; in English mode, user content and real business records stay untouched.</p></div>
-      <div class="card"><h3>Quick switch above your username <span class="tag">One click</span></h3><p>A language toggle sits directly above the username capsule in the Stellar Engine and at the top of the user menu. Switching updates the main app, the Stellar Engine canvas title and bottom HUD in place, with no page refresh.</p></div>
-      <div class="card"><h3>Fewer pages, same features <span class="tag">Merged entries</span></h3><p>Image Studio, App Builder, Cross-border Tools and External AI Tools now share the four tabs of Creator Tools; Profile and My Star merged; Policy News and Living Services merged; Top-up, Withdraw and Transactions merged. Legacy routes redirect, and the standalone /launch flow stays intact.</p></div>
-      <div class="card"><h3>Email / SMS sign-in &amp; sign-up <span class="tag">Live</span></h3><p>Sign in or register with email or SMS verification codes, backed by per-account data isolation, login device management and exportable session logs, so entry and usage are verifiable and traceable.</p></div>
-      <div class="card"><h3>Private cloud storage on sign-up <span class="tag">200MB / account</span></h3><p>Every account gets an independent space (200MB by default, 20MB per file). Files and generated outcomes stay in the cloud and come back intact on any device. Over-limit states are stated explicitly — never silently truncated.</p></div>
-      <div class="card"><h3>Channel attribution &amp; promotion tracking <span class="tag">Traceable</span></h3><p>Generate dedicated attribution links or QR codes for Moments, communities, official accounts, Xiaohongshu, Zhihu, GitHub, seed-user DMs and custom channels. Record who posted what, where, and how many leads arrived; summarize performance and suggestions daily or weekly.</p></div>
+      <div class="step"><div><b>01 Choose a direction · Startup Ideas</b><span>Verify public sources online, then run a hard reality check: startup cost, work hours, unit gross profit, 7-day paid validation, stop conditions and compliance. Ideas that lack evidence or do not add up are rejected instead of displayed as “viable.”</span></div></div>
+      <div class="step"><div><b>02 Break it into action · Startup Companion</b><span>Turn a one-line goal into 8 validatable modules: Startup Diagnosis, Opportunity Radar, Customer Validation, Positioning &amp; Proposition, MVP Design, Acquisition Experiments, Growth Review, and Finance &amp; Joint Operations. Missing facts are marked “to be verified.”</span></div></div>
+      <div class="step"><div><b>03 Drive execution · AI-Native Joint Operations</b><span>Run goal → plan → human confirmation → execution → delivery → insights. AI drafts the plan, but tasks are created only after you confirm. Every step can be traced, revised and confirmed.</span></div></div>
+      <div class="step"><div><b>04 Operate the business · Joint Operations Workspace</b><span>Joint projects, events, to-dos, outcomes and finance/settlement entries share one thread with a six-step path. Every metric comes from real business records; no data means an honest empty state or zero.</span></div></div>
+      <div class="step"><div><b>05 Control cost · Dazhihui AI</b><span>Local free models by default, with a local knowledge base and tool calls. When a stronger model is needed, paid models clearly show cost and per-use billing before you switch.</span></div></div>
     </div>
   </section>
 
-  <section id="modules" class="wrap">
-    <p class="sec-h">CORE CAPABILITIES</p>
-    <h2>Built around one loop: real task → confirmation → reusable outcome</h2>
-    <div class="grid g3">
-      <div class="card"><h3>Onboarding progress <span class="tag">4 steps</span></h3><p>Not sure what to do after signing up? The tracker shows exactly where you are and what's missing, and links straight to the matching task.</p></div>
-      <div class="card"><h3>First task: "My First Action Plan"</h3><p>Tired of landing on an empty workspace? Enter a goal and blocker, get an actionable draft immediately, and have something real to do in minute one.</p></div>
-      <div class="card"><h3>Next-step task flow</h3><p>No follow-through after finishing one step? The flow keeps recommending the next action based on your progress, so one finished item naturally leads to another.</p></div>
-      <div class="card"><h3>In-task AI team &amp; action cards</h3><p>Plain Q&amp;A rarely turns into a result. Three stages produce an action card draft; once you accept it, it enters your outcomes library.</p></div>
-      <div class="card"><h3>My Outcomes &amp; Reuse Center</h3><p>Outcomes scattered everywhere? See real accepted outcomes in one place and click "Start from this" to pre-fill a new task automatically.</p></div>
-      <div class="card"><h3>End-to-end status &amp; recovery</h3><p>Stuck with nobody telling you? Progress refreshes live, failures surface clear messages, and first-time drop-off has a matching recovery entry.</p></div>
-      <div class="card"><h3>Startup Co-pilot <span class="tag">12 seats</span></h3><p>One-line goal generates an editable 8-module startup plan. Twelve specialized seats cover diagnosis, opportunity radar, customer validation, asset library and agreement-based settlement, executing task cards in dependency order.</p></div>
-      <div class="card"><h3>Dazhihui AI <span class="tag">Multi-model chat</span></h3><p>Multi-model chat, tool calling and split-screen comparison. Switch to the local free engine at any time; before switching to a paid model, the UI states the cost explicitly. Legacy "AI Workspace / One-click Launch" merged into tabs or redirects.</p></div>
-      <div class="card"><h3>Joint operations &amp; ledger</h3><p>Joint projects, co-marketing events, task marketplace, agreement signing, revenue accounting and commission settlement sheets share one workflow. My Ledger aggregates agreements, projects, earnings and compute assets — all traceable to real records.</p></div>
-    </div>
-  </section>
-
-  <section id="language" class="wrap">
-    <p class="sec-h">BILINGUAL BY DESIGN</p>
-    <h2>Chinese / English: one language preference from the first screen to the Stellar Engine</h2>
-    <p class="sub">Language is more than translated navigation. The first-visit gate, UI dictionary, dynamic prompts, Stellar Engine canvas text and quick switch all share the same preference.</p>
-    <div class="grid g3">
-      <div class="card"><h3>① Language picker on first visit</h3><p>The first time you open Zhilianhui, you see a Chinese / English choice before anything else. The main UI is not mounted until you choose; the selection applies immediately and is stored as a local preference.</p></div>
-      <div class="card"><h3>② One-click quick switch</h3><p>Both the area above the Stellar Engine username and the top of the user menu offer a two-state toggle. Main app and Stellar Engine stay in sync through a message protocol; the choice persists across reloads.</p></div>
-      <div class="card"><h3>③ Site-wide consistency &amp; boundaries</h3><p>Fixed copy and prompts across navigation, settings, workspace, Startup Co-pilot, knowledge base, help and compliance are translated together. User nicknames, input, AI message bodies and real business records remain in their original language and are never altered.</p></div>
-    </div>
-    <p class="note"><b>About language preference:</b> Stored in this browser (<code>zlh_language</code> in localStorage). After signing in you can change it anytime in Settings or via the quick switch in the Stellar Engine. The Chinese and English pages mirror each other section by section.</p>
-  </section>
-
-  <section id="scenes" class="wrap">
-    <p class="sec-h">SCENARIOS</p>
-    <h2>Four typical scenarios</h2>
+  <section id="highlights" class="wrap">
+    <p class="sec-h">REAL PRODUCT HIGHLIGHTS</p>
+    <h2>Five real highlights from the video</h2>
+    <p class="sub">Every screenshot below is the real product UI, not concept art. The zeros and empty states are the true data state at that moment.</p>
     <div class="grid g2">
-      <div class="card scene"><b>First visit: finish the first thing</b><p>The onboarding completion screen connects directly to "Onboarding progress + First task" — no hunting for entries. Two sentences about your situation produce your first action plan.</p></div>
-      <div class="card scene"><b>You have a concrete task: get a reviewable action card</b><p>Enter the task and context in the workspace; the in-task AI team produces an action card draft. Accept item by item to add it to your outcomes library, and progress advances with it.</p></div>
-      <div class="card scene"><b>You only have a one-line idea: let Startup Co-pilot break it down</b><p>Enter one goal to generate an editable 8-module plan and 12-seat task cards. Missing fields are marked "to verify" — no fabricated customers, revenue or market sizing.</p></div>
-      <div class="card scene"><b>Returning user or English-speaking teammate: continue from outcomes</b><p>Open "My Outcomes", review accepted items and click "Start from this" to carry the previous context forward. Switch to English in one click so teammates and overseas partners can read the interface directly.</p></div>
+      <div class="card"><img src="https://aka.doubaocdn.com/s/2yOQmXTwv8" alt="Stellar Hub Startup Companion real UI" loading="lazy"><h3>Startup Companion: one sentence → 8 validatable modules</h3><p>One goal becomes eight editable, confirmable and traceable drafts. Missing fields are clearly marked “to be verified,” never disguised as facts.</p></div>
+      <div class="card"><img src="https://aka.doubaocdn.com/s/FVhDvFuPYV" alt="Stellar Hub Startup Ideas real UI" loading="lazy"><h3>Startup Ideas: pass the reality check first</h3><p>Source whitelist plus hard checks on cost, hours, gross profit, 7-day paid validation and compliance. If it does not add up, it is rejected. When nothing passes, the empty state is honest.</p></div>
+      <div class="card"><img src="https://aka.doubaocdn.com/s/JCwPYU87E0" alt="Stellar Hub AI-Native Joint Operations real UI" loading="lazy"><h3>AI-Native Joint Operations: AI drafts, humans confirm</h3><p>Goal → plan → human confirmation → execution → delivery → insights. Tasks are created only after you confirm the plan, so AI never acts on its own.</p></div>
+      <div class="card"><img src="https://aka.doubaocdn.com/s/XU02htjLeU" alt="Stellar Hub Joint Operations Workspace real UI" loading="lazy"><h3>Joint Operations Workspace: real metrics, six-step path</h3><p>Next action, six-step path, to-dos, outcomes and settlement entries in one workspace. “In-progress projects 0, To-dos 3” are real records—no padded numbers.</p></div>
+      <div class="card"><img src="https://aka.doubaocdn.com/s/SRRDb5Exdz" alt="Dazhihui AI real UI" loading="lazy"><h3>Dazhihui AI: local free by default, paid clearly priced</h3><p>Platform local free model first, with local knowledge base and tool calls. Paid models clearly display cost and per-use billing.</p></div>
+      <div class="card"><img src="https://aka.doubaocdn.com/s/99Yo8A7GId" alt="Stellar Hub full intro animation" loading="lazy"><h3>Full intro animation: Click AI into reality</h3><p>Particles gather into the title in deep space, dissolve and reform as a glowing ring that lights up the galaxy. The new demo keeps this full intro in both Chinese and English versions.</p></div>
     </div>
   </section>
 
   <section id="boundary" class="wrap">
     <p class="sec-h">HONESTY</p>
-    <h2>Real data and clear boundaries</h2>
+    <h2>Real data and clear boundaries: what Stellar Hub will not do</h2>
     <ul class="clean">
-      <li><b>Local free engine first; usable at zero cost.</b> When a stronger model is needed, the UI first makes costs and consumption explicit — never a hidden charge.</li>
-      <li><b>No data means an honest empty state.</b> No fake numbers or fake lists fill the interface; capabilities and statuses come from real APIs and real records.</li>
-      <li><b>AI output is a reference draft.</b> Publishing, transactions, contracts and commitments are confirmed by the user. We do not promise returns, nor invent user counts, revenue, funding or rankings.</li>
-      <li><b>Platform role boundary.</b> Zhilianhui provides information matching and workflow tooling. It does not hold funds, guarantee performance or process settlements on users' behalf; partners sign their own written agreements and settle directly.</li>
-      <li><b>Under continuous iteration.</b> The capabilities above are live at the public beta entry. If you still see an older interface, refresh the page or scan the QR code again.</li>
+      <li><b>No revenue promises or success guarantees.</b> 7-day paid validation requires real conversations with customers and real payments; the reality check is a filter, not a guarantee.</li>
+      <li><b>No invented data.</b> Missing facts are marked “to be verified”; no data means an honest empty state, never fabricated customers, revenue, market size or user counts.</li>
+      <li><b>No silent charges.</b> Local free models are the default; paid models show costs and per-use billing before switching.</li>
+      <li><b>No final decisions on your behalf.</b> AI output is a reference draft and does not replace customer interviews, legal, financial or investment advice. Publishing, contracts, transactions and commitments are confirmed by you.</li>
+      <li><b>No overreach beyond the platform's role.</b> Stellar Hub only provides information matching and workflow tooling. It does not hold funds, guarantee fulfillment or handle settlements.</li>
     </ul>
+    <div class="btns"><a class="btn" href="./articles/v3-8-modules.html">Read the full article: five-step loop and five highlights ↗</a><a class="btn" href="../articles/v3-8-modules.html" hreflang="zh-CN" lang="zh-CN">阅读中文版 ↗</a></div>
   </section>
 
   <section id="contact" class="wrap">
     <p class="sec-h">CONTACT</p>
-    <h2>Contact Zhilianhui / join the community</h2>
-    <p class="sub">For beta access, partnerships or feedback, reach us through any channel below.</p>
+    <h2>Try it now / contact us</h2>
+    <p class="sub">Watch the full demo first, then decide whether to type your first sentence. Try the public beta, or send feedback and partnership ideas.</p>
+    <div class="btns" style="margin-top:0"><a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">Join the beta (GitHub channel) ↗</a><a class="btn" href="./first-minute.html">1-minute English guide ↗</a><a class="btn" href="../first-minute.html" hreflang="zh-CN" lang="zh-CN">中文指南 ↗</a></div>
     <div class="contact-grid">
       <div class="contact-card">
         <h3>Get in touch</h3>
-        <p>Email us with your question or partnership idea; we'll reply as soon as we can.</p>
+        <p>Email us with your question or partnership idea; we will reply as soon as we can.</p>
         <div class="contact-links">
-          <a class="contact-link" href="mailto:1204776001@qq.com">
-            <span><small>Email</small><b>1204776001@qq.com</b></span><em>Write to us ↗</em>
-          </a>
-          <a class="contact-link" href="https://github.com/yjw0806/YAN99999/issues" target="_blank" rel="noopener">
-            <span><small>Feedback</small><b>GitHub Issues</b></span><em>Open an issue ↗</em>
-          </a>
-          <a class="contact-link" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1" target="_blank" rel="noopener">
-            <span><small>Try it now</small><b>Zhilianhui public beta</b></span><em>Join beta ↗</em>
-          </a>
+          <a class="contact-link" href="mailto:1204776001@qq.com"><span><small>Email</small><b>1204776001@qq.com</b></span><em>Write to us ↗</em></a>
+          <a class="contact-link" href="https://github.com/yjw0806/YAN99999/issues" target="_blank" rel="noopener"><span><small>Feedback</small><b>GitHub Issues</b></span><em>Open an issue ↗</em></a>
         </div>
       </div>
       <div class="contact-card qr-card">
-        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7" alt="Zhilianhui WeChat group QR code" width="180" height="253" loading="lazy">
-        <p>Scan with WeChat to join the Zhilianhui community group</p>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7" alt="Stellar Hub WeChat community group QR code" width="180" height="253" loading="lazy">
+        <p>Scan with WeChat to join the Stellar Hub community group</p>
         <p class="expire">Group QR code valid until Dec 25; if expired, please email us</p>
       </div>
     </div>
@@ -237,13 +217,8 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;c
 </main>
 <footer>
   <div class="foot">
-    <span>Zhilianhui · STELLAR HUB ｜ Turn AI Into Real Work ｜ This page collects no personal information</span>
-    <span>
-      <a href="https://yjw0806.github.io/" hreflang="zh-CN" lang="zh-CN">中文版</a> ·
-      <a href="https://github.com/yjw0806/YAN99999" target="_blank" rel="noopener">GitHub repository</a> ·
-      <a href="./first-minute.html">First-minute guide</a> ·
-      Updated: Dec 19, 2026 (bilingual release)
-    </span>
+    <span>Stellar Hub · 星耀枢纽 ｜ Click AI into reality ｜ This page collects no personal information</span>
+    <span><a href="https://yjw0806.github.io/" hreflang="zh-CN" lang="zh-CN">中文版</a> · <a href="https://github.com/yjw0806/YAN99999" target="_blank" rel="noopener">GitHub repository</a> · <a href="./articles/v3-8-modules.html">Full article</a> · Updated Dec 20, 2026</span>
   </div>
 </footer>
 </body>
