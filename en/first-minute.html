@@ -1,199 +1,397 @@
 <!doctype html>
+
 <html lang="en">
+
 <head>
+
 <meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
 <title>Your First Minute: From an Empty Workspace to a Reusable Outcome | Zhilianhui</title>
+
 <meta name="description" content="A complete guide to your first minute on Zhilianhui: describe your goal and blocker to generate My First Action Plan, let the in-task AI team draft an action card in three stages, accept it into My Outcomes, and reuse it via Start from this.">
+
 <link rel="canonical" href="https://yjw0806.github.io/en/first-minute.html">
+
 <link rel="alternate" hreflang="zh-CN" href="https://yjw0806.github.io/first-minute.html">
+
 <link rel="alternate" hreflang="en" href="https://yjw0806.github.io/en/first-minute.html">
+
 <style>
+
 :root{--bg:#070b1a;--line:rgba(255,255,255,.1);--tx:#f2f5ff;--tx2:#b9c3e6;--tx3:#8391bd;--acc:#7c9cff;--acc2:#62e6c8;--radius:18px}
+
 *{box-sizing:border-box;margin:0;padding:0}
+
 html{scroll-behavior:smooth}
+
 body{font:15px/1.78 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--tx);background:radial-gradient(1000px 480px at 85% -10%,rgba(124,156,255,.22),transparent 62%),radial-gradient(720px 400px at 5% 5%,rgba(98,230,200,.09),transparent 56%),var(--bg);min-height:100vh}
+
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+
 header{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.84);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+
 .nav{max-width:900px;margin:0 auto;padding:13px 20px;display:flex;align-items:center;gap:16px}
+
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--tx);white-space:nowrap}
+
 .dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 0 14px rgba(124,156,255,.9)}
+
 .lang-link{padding:6px 11px;border-radius:999px;border:1px solid rgba(124,156,255,.35);color:#c9d6ff;font-size:12.5px;font-weight:700;white-space:nowrap}
+
 .lang-link:hover{text-decoration:none;background:rgba(124,156,255,.14)}
+
 .nav .cta-sm{margin-left:auto;padding:8px 14px;border-radius:999px;background:linear-gradient(135deg,var(--acc),#8b7dff);color:#fff;font-weight:700;font-size:13px;white-space:nowrap}
+
 .wrap{max-width:900px;margin:0 auto;padding:46px 20px 0}
+
 .kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;border:1px solid rgba(124,156,255,.35);background:rgba(124,156,255,.1);color:#c9d6ff;font-size:12.5px;font-weight:600}
+
 h1{font-size:clamp(30px,5.4vw,48px);line-height:1.22;letter-spacing:-1px;margin:18px 0 12px;font-weight:850}
+
 .lead{font-size:16.5px;color:var(--tx2);margin-bottom:24px}
+
 .lead b{color:var(--tx)}
+
 h2{font-size:clamp(22px,3.6vw,30px);line-height:1.3;margin:0 0 16px;font-weight:800}
+
 .sec{margin-top:42px}
+
 .sub{color:var(--tx2);margin-bottom:16px}
+
 .steps{counter-reset:s;display:grid;gap:14px}
+
 .step{position:relative;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:var(--radius)}
+
 .step:before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:850;font-size:17px;color:#071022;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+
 .step h3{font-size:17px;margin-bottom:6px}
+
 .step p{font-size:14px;color:var(--tx2);margin:3px 0}
+
 .step b{color:var(--tx)}
+
 table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+
 th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+
 th{color:var(--tx);background:rgba(124,156,255,.08);font-weight:750}
+
 td{color:var(--tx2)}td b{color:var(--tx)}
+
 tr:last-child td{border-bottom:none}
+
 .note{margin-top:18px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,212,121,.3);background:rgba(255,212,121,.07);color:#f3e2b8;font-size:13.5px}
+
 ul.clean{list-style:none;display:grid;gap:10px}
+
 ul.clean li{position:relative;padding-left:22px;color:var(--tx2);font-size:14px}
+
 ul.clean li:before{content:"";position:absolute;left:2px;top:10px;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+
 ul.clean b{color:var(--tx)}
+
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
 .btn{padding:12px 18px;border-radius:12px;font-weight:750;border:1px solid var(--line);color:var(--tx);background:rgba(255,255,255,.04)}
+
 .btn.p{background:linear-gradient(135deg,var(--acc),#8b7dff);border-color:transparent;color:#fff}
+
 .card-cta{margin-top:46px;padding:24px;border-radius:var(--radius);border:1px solid rgba(124,156,255,.35);background:linear-gradient(135deg,rgba(124,156,255,.14),rgba(98,230,200,.06))}
+
 .card-cta h2{margin-bottom:8px}.card-cta p{color:var(--tx2)}
+
 .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:16px}
+
 .contact-card{padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(255,255,255,.04)}
+
 .contact-card h3{font-size:17px;margin-bottom:6px}
+
 .contact-card>p{font-size:13.5px;color:var(--tx2)}
+
 .contact-links{display:grid;gap:10px;margin-top:16px}
+
 .contact-link{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);color:var(--tx)}
+
 .contact-link:hover{text-decoration:none;border-color:rgba(124,156,255,.55)}
+
 .contact-link small{display:block;font-size:11.5px;color:var(--tx3);margin-bottom:2px}
+
 .contact-link b{font-size:15px;word-break:break-all}
+
 .contact-link em{font-style:normal;font-size:12px;color:var(--acc);white-space:nowrap}
+
 .qr-card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:9px}
+
 .qr-card img{width:170px;height:auto;max-width:100%;border-radius:12px;border:1px solid var(--line);background:#fff;padding:5px}
+
 .qr-card p{font-size:13px;color:var(--tx2)}
+
 .qr-card .expire{font-size:12px;color:#ffd479}
+
 footer{margin-top:54px;border-top:1px solid var(--line);padding:24px 20px 44px;color:var(--tx3);font-size:12.5px}
+
 .foot{max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+
 .foot a{color:var(--tx2)}
+
 @media(max-width:640px){.nav{padding:12px 16px}.wrap{padding-top:36px}h1{font-size:30px}.step{grid-template-columns:40px 1fr;padding:16px;gap:12px}.step:before{width:36px;height:36px;font-size:15px}th,td{padding:10px 11px;font-size:13px}.btns .btn{flex:1;text-align:center}.foot{display:block}.foot span{display:block;margin-bottom:8px}.contact-grid{grid-template-columns:1fr}.contact-card{padding:18px}.contact-link{flex-direction:column;align-items:flex-start;gap:4px}}
+
 </style>
+
 <script src="../assets/attr-forward.js" defer></script>
+
 <meta property="og:title" content="Your First Minute in Stellar Hub | From blank workspace to a reusable result">
+
 <meta property="og:description" content="A complete first-minute guide to Stellar Hub: write your goal and current state, generate your first action plan, review an AI team draft, confirm it, and reuse the result.">
+
 <meta property="og:type" content="article">
+
 <meta property="og:url" content="https://yjw0806.github.io/en/first-minute.html">
+
 <meta property="og:image" content="https://aka.doubaocdn.com/s/tCvVhy6DUI">
+
 <meta property="og:image:width" content="1920">
+
 <meta property="og:image:height" content="1080">
+
 <meta name="twitter:card" content="summary_large_image">
+
 </head>
+
 <body>
+
 <header>
+
   <div class="nav">
+
     <a class="brand" href="./"><span class="dot"></span>Zhilianhui</a>
+
     <a class="lang-link" href="https://yjw0806.github.io/first-minute.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+
     <a class="cta-sm" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">Join Beta ↗</a>
+
   </div>
+
 </header>
+
 <main class="wrap">
+
   <span class="kicker">GUIDE · YOUR FIRST MINUTE</span>
+
   <h1>From an empty workspace to your first reusable outcome</h1>
+
   <p class="lead">Stellar Hub turns your first minute into something you can finish: write down your goal and blocker, get an action plan and an action-card draft, accept it into “My Outcomes,” and pick up from there next time.</p>
 
+
+
   <section class="sec">
+
     <h2>Four steps to finish your first small thing</h2>
+
     <div class="steps">
+
       <div class="step"><div>
+
         <h3>Write one line about your goal and blocker → get "My First Action Plan"</h3>
+
         <p><b>What you'll see:</b> the first-task card on your workspace, asking only for "what you want to accomplish" and "where you are stuck right now".</p>
+
         <p><b>What to do:</b> write it in one plain sentence, e.g. "I want to build a campus service, and I am exploring where to start."</p>
+
         <p><b>Done when:</b> you receive an actionable draft; all AI output is labeled as a reference draft by default.</p>
+
       </div></div>
+
       <div class="step"><div>
+
         <h3>In-task AI team → a three-stage action card draft</h3>
+
         <p><b>What you'll see:</b> the same task broken down in stages — decomposition, execution steps and cautions — converging into one reviewable action card.</p>
+
         <p><b>What to do:</b> add real context (time, budget, existing resources) so the draft fits your reality.</p>
+
         <p><b>Done when:</b> you have an action card you can review item by item and keep revising in your next session.</p>
+
       </div></div>
+
       <div class="step"><div>
+
         <h3>Accept → automatically saved to "My Outcomes"</h3>
+
         <p><b>What you'll see:</b> once accepted, the action card enters your outcomes library and onboarding progress advances live (4-step tracker: join → first plan → plan steps → first outcome).</p>
+
         <p><b>What to do:</b> check whether the draft fits your situation, then accept it or edit it first.</p>
+
         <p><b>Done when:</b> your first accepted outcome appears in "My Outcomes" and the tracker moves one step forward.</p>
+
       </div></div>
+
       <div class="step"><div>
+
         <h3>Start from this → a reusable next step</h3>
+
         <p><b>What you'll see:</b> the Outcomes &amp; Reuse Center offers "Start from this", and the next-step task flow recommends what to do next.</p>
+
         <p><b>What to do:</b> click "Start from this" — the previous task and context are pre-filled so you can begin the next version or next order directly.</p>
+
         <p><b>Done when:</b> your second session starts from your first outcome and continues as one running action record.</p>
+
       </div></div>
+
     </div>
+
     <p class="note"><b>Confirmation flow:</b> AI-generated action plans and action cards serve as reference drafts. Publishing, transactions, contracts and commitments happen after you confirm them.</p>
+
   </section>
 
+
+
   <section class="sec">
+
     <h2>Four common blockers, four matching entries</h2>
+
     <table>
+
       <thead><tr><th>Where you might be stuck</th><th>Where to go</th><th>How it helps</th></tr></thead>
+
       <tbody>
+
         <tr><td>Signed up and wondering where to click</td><td><b>Onboarding progress</b></td><td>A 4-step tracker shows where you are and what's missing; click straight into the task</td></tr>
+
         <tr><td>AI answers feel generic and miss the mark</td><td><b>In-task AI team &amp; action cards</b></td><td>Breaks your concrete task down in stages and converges into an item-by-item reviewable card</td></tr>
+
         <tr><td>Finished work is scattered and lost</td><td><b>My Outcomes &amp; Reuse Center</b></td><td>See real outcomes in one place; one click on "Start from this" pre-fills a new task</td></tr>
+
         <tr><td>After one run, the next step is unclear</td><td><b>Next-step task flow</b></td><td>Recommends the next action from your progress, connecting the next session</td></tr>
+
       </tbody>
+
     </table>
+
   </section>
 
+
+
   <section class="sec">
+
     <h2>How we work</h2>
+
     <ul class="clean">
+
       <li><b>Local free engine first; start at zero cost.</b> When a stronger model is needed, the UI shows costs and consumption upfront, and switches after you confirm.</li>
+
       <li><b>Page data comes from real records.</b> When there are no records yet, the UI shows a real empty state; every number traces back to its source.</li>
+
       <li><b>AI output serves as a reference draft.</b> Publishing, transactions, contracts and commitments happen after you confirm them; user counts, revenue, funding and rankings follow real records as they are added.</li>
+
       <li><b>Under continuous iteration.</b> The capabilities above are live at the public beta entry. Refresh to load the latest build. The beta supports email / SMS verification sign-in, gives every account private cloud storage (200MB by default) and includes channel attribution and promotion tracking.</li>
+
     </ul>
+
   </section>
+
+
 
   <section class="sec" id="contact">
+
     <h2>Contact Zhilianhui / join the community</h2>
+
     <p class="sub">For beta access, partnerships or feedback, reach us through any channel below.</p>
+
     <div class="contact-grid">
+
       <div class="contact-card">
+
         <h3>Get in touch</h3>
+
         <p>Email us with your question or partnership idea; we'll reply as soon as we can.</p>
+
         <div class="contact-links">
+
           <a class="contact-link" href="mailto:1204776001@qq.com">
+
             <span><small>Email</small><b>1204776001@qq.com</b></span><em>Write to us ↗</em>
+
           </a>
-          <a class="contact-link" href="https://github.com/yjw0806/YAN99999/issues" target="_blank" rel="noopener">
+
+          <a class="contact-link" href="https://github.com/yjw0806/xingyao-hub/issues" target="_blank" rel="noopener">
+
             <span><small>Feedback</small><b>GitHub Issues</b></span><em>Open an issue ↗</em>
+
           </a>
+
         </div>
+
       </div>
+
       <div class="contact-card qr-card">
+
         <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7" alt="Zhilianhui WeChat group QR code" width="170" height="239" loading="lazy">
+
         <p>Scan with WeChat to join the Zhilianhui community group</p>
+
         <p class="expire">Group QR code valid until Dec 25; if expired, please email us</p>
+
       </div>
+
     </div>
+
   </section>
 
+
+
   <section class="card-cta">
+
     <h2>Try your first minute now</h2>
+
     <p>Open the public beta and walk through the four steps; or visit the landing page to see all core capabilities.</p>
+
     <div class="btns">
+
       <a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">Join the beta — claim your first action plan ↗</a>
+
       <a class="btn" href="./">Back to the English landing page</a>
+
     </div>
+
     <div style="display:flex;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap">
+
       <img src="https://aka.doubaocdn.com/s/7BcRYZxvzK" alt="QR code for the Zhilianhui public beta" width="104" height="104" style="border-radius:10px;border:1px solid var(--line);background:#fff;padding:4px">
+
       <span style="font-size:13px;color:var(--tx2)">Scan to open the beta on your phone<br>Email / SMS verification sign-in</span>
+
     </div>
+
   </section>
+
 </main>
+
 <footer>
+
   <div class="foot">
+
     <span>Zhilianhui · STELLAR HUB ｜ Turn AI Into Real Work</span>
+
     <span>
-      <a href="https://github.com/yjw0806/YAN99999" target="_blank" rel="noopener">GitHub repository</a> ·
+
+      <a href="https://github.com/yjw0806/xingyao-hub" target="_blank" rel="noopener">GitHub repository</a> ·
+
       <a href="https://yjw0806.github.io/" hreflang="zh-CN" lang="zh-CN">中文版</a> ·
+
       <a href="https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3" target="_blank" rel="noopener">Data-control page</a> ·
+
       <a href="https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html" target="_blank" rel="noopener">Long-form article</a> ·
+
       Updated: Dec 19, 2026
+
     </span>
+
   </div>
+
 </footer>
+
 </body>
+
 </html>
