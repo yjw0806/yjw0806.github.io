@@ -1,29 +1,35 @@
 # yjw0806.github.io · 星耀枢纽 Zhilianhui
 
-星耀枢纽公测展示页（中文版）—— 把 AI 扣进现实：入驻即用的 AI 联合运营工作台。
+星耀枢纽公测展示页 —— 把 AI 扣进现实：不是多一个 AI 聊天框，而是一套能落地的 AI 创业运营闭环。
 
 - 中文版主页：<https://yjw0806.github.io/>
 - English landing page: <https://yjw0806.github.io/en/>
+- 中文完整说明：<https://yjw0806.github.io/articles/v3-8-modules.html>
+- English full article: <https://yjw0806.github.io/en/articles/v3-8-modules.html>
 - 中文入驻第一分钟指南：<https://yjw0806.github.io/first-minute.html>
 - English first-minute guide: <https://yjw0806.github.io/en/first-minute.html>
 - 公测入口：<https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
 - 公开仓库与反馈：<https://github.com/yjw0806/YAN99999>
 
+## 2026-12-20 更新
+
+- 推广内容全面重写：围绕「星耀枢纽为什么存在」与「五步 AI 创业运营闭环」展开——现实优先（先核算成本、工时、毛利、7 天付费验证，算不过来拒收）、全程留痕（缺信息标待补证、真实空态）、免费优先（默认本机免费模型，付费按量明示）。
+- 新版中英文演示视频上线：开头为完整星耀枢纽开场动画（粒子汇聚成标题 → 碎裂 → 星环 → 星系），随后是「为什么是星耀枢纽」「五步 AI 创业运营闭环」两张信息卡与 5 段真实产品界面（创业陪跑 8 模块、创业想法库现实门槛、AI 原生联营、联合运营工作台、大智汇 AI）。
+  - 中文版 76.5 秒：<https://aka.doubaocdn.com/s/nHo9gLUYkJ>（封面 `https://aka.doubaocdn.com/s/LtDUVkjwVa`，字幕 `https://aka.doubaocdn.com/s/k2Bm3WHDnN`）
+  - English 75.1s: <https://aka.doubaocdn.com/s/NECIVBE8OY>（poster `https://aka.doubaocdn.com/s/tCvVhy6DUI`，SRT `https://aka.doubaocdn.com/s/43RSmxXbXp`）
+- 中文与英文主页均内嵌新版视频、五步闭环、5 个真实亮点与边界说明；中英文完整说明文章同步改版并互链。
+- 边界不变：AI 输出是参考草案，不是收益承诺；不编造数据；平台不托管资金、不提供履约担保、不代办结算。
+
 ## 页面结构
 
 | 文件 | 语言 | 说明 |
 | --- | --- | --- |
-| `index.html` | 中文 | 公开展示主页（深空蓝单文件、内联 CSS、无外部脚本字体） |
-| `en/index.html` | English | 英文展示主页，与中文页章节一一对应，顶部可互切语言 |
-| `first-minute.html` | 中文 | 入驻第一分钟完整指南（四步流程 + 四个卡点 + 边界） |
-| `en/first-minute.html` | English | First-minute guide in English |
+| `index.html` | 中文 | 中文展示主页（新版视频、存在意义、五步闭环、5 个真实亮点、边界与联系） |
+| `en/index.html` | English | 英文展示主页，与中文页章节一一对应 |
+| `articles/v3-8-modules.html` | 中文 | 完整图文说明：为什么做星耀枢纽、五步闭环、5 个亮点与边界 |
+| `en/articles/v3-8-modules.html` | English | Full English article |
+| `first-minute.html` / `en/first-minute.html` | 中文 / English | 入驻第一分钟指南 |
 | `llms.txt` / `sitemap.xml` / `robots.txt` | — | 面向 AI 摘要与搜索引擎的双语索引 |
-
-## 2026-12-19 更新
-
-- 中文版与英文版推广页同步升级：新增全站中英文语言系统（首访先选语言、`zlh_language` 持久化、用户名上方快捷切换）、减页不减功能（创作工具四页签等入口合并）、12 席创业陪跑、大智汇AI、联营台账与平台角色边界。
-- 新增英文版入驻指南 `en/first-minute.html`；中文与英文页面通过 hreflang 互相声明，并写入 `sitemap.xml`。
-- 详细实证见 `zhilianhui-v2/docs/星耀枢纽_多语言与中英文推广实证_20261219.md`。
 
 ## 边界
 
