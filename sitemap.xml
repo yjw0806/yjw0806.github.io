@@ -20,19 +20,21 @@
   </url>
   <url>
     <loc>https://yjw0806.github.io/first-minute.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yjw0806.github.io/first-minute.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yjw0806.github.io/en/first-minute.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yjw0806.github.io/first-minute.html"/>
   </url>
   <url>
     <loc>https://yjw0806.github.io/en/first-minute.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yjw0806.github.io/first-minute.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yjw0806.github.io/en/first-minute.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yjw0806.github.io/first-minute.html"/>
   </url>
   <url>
     <loc>https://yjw0806.github.io/articles/v3-8-modules.html</loc>
