@@ -8,20 +8,36 @@ permissions:
 jobs:
   apply:
     runs-on: ubuntu-latest
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
       - name: Download and commit updated pages
         run: |
-          set -e
-          curl -fsSL "https://aka.doubaocdn.com/s/ZfdoM1MgVS" -o index.html
-          curl -fsSL "https://aka.doubaocdn.com/s/3vefi45sme" -o en/index.html
-          curl -fsSL "https://aka.doubaocdn.com/s/HjDEJc8rYV" -o first-minute.html
-          curl -fsSL "https://aka.doubaocdn.com/s/fChSZVKFZ8" -o en/first-minute.html
-          curl -fsSL "https://aka.doubaocdn.com/s/N9yVS09Sbr" -o en/articles/v3-8-modules.html
+          set -euo pipefail
+          curl -fsSL --connect-timeout 10 --max-time 30 "https://litter.catbox.moe/ax21p6.html" -o index.html
+          curl -fsSL --connect-timeout 10 --max-time 30 "https://litter.catbox.moe/xejmz7.html" -o en/index.html
+          curl -fsSL --connect-timeout 10 --max-time 30 "https://litter.catbox.moe/q0gi39.html" -o first-minute.html
+          curl -fsSL --connect-timeout 10 --max-time 30 "https://litter.catbox.moe/41mhqy.html" -o en/first-minute.html
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('en/articles/v3-8-modules.html')
+          t = p.read_text(encoding='utf-8')
+          a = 'Directions that pass all seven gates enter the shortlist. When nothing new has passed yet, the page shows a real empty state; citation records and calculation records appear separately, and only content with a calculation record carries the “verified” label.'
+          b = 'Directions that pass all seven gates enter the shortlist. The shortlist page reads current records in real time: entries appear as they clear every gate, and the page shows a genuine empty state while the shortlist is empty; citation records and calculation records appear separately, and only content with a calculation record carries the “verified” label.'
+          c = 'With no records yet, the workspace shows zero or a real empty state.'
+          d = 'Every workspace reflects current records directly, showing live counts or a genuine empty state.'
+          if a in t:
+              t = t.replace(a, b)
+          if c in t:
+              t = t.replace(c, d)
+          if a not in t and 'The shortlist page reads current records in real time' not in t:
+              raise SystemExit('article patch target missing')
+          p.write_text(t, encoding='utf-8')
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html en/index.html first-minute.html en/first-minute.html en/articles/v3-8-modules.html
-          git diff --cached --quiet || git commit -m "Apply positive promo copy v2 to landing and guide pages"
+          git diff --cached --quiet || git commit -m "Apply positive promo copy v2 to landing, guide and article pages"
           git push
