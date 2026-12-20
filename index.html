@@ -1,487 +1,259 @@
 <!doctype html>
-
 <html lang="zh-CN">
-
 <head>
-
 <meta charset="utf-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-
 <title>星耀枢纽 Stellar Hub · 一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统</title>
-
 <meta name="description" content="星耀枢纽 v3.0.0 公测：一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统。7 道现实门槛、8 个可验证模块、五层系统与三步开始；附 76.5 秒完整开场动画 + 5 段真实产品界面视频。">
-
 <meta property="og:title" content="星耀枢纽 · 一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统">
-
 <meta property="og:description" content="方向有依据，行动有闭环，成本有边界。把一句话目标跑成可验证、可确认、可复盘的 AI 创业运营系统；76.5 秒完整演示。">
-
 <meta property="og:type" content="website">
-
 <meta property="og:image" content="https://aka.doubaocdn.com/s/LtDUVkjwVa">
-
 <meta property="og:video" content="https://aka.doubaocdn.com/s/nHo9gLUYkJ">
+<meta name="theme-color" content="#070b1a">
+<meta property="og:site_name" content="星耀枢纽 Stellar Hub">
+<meta property="og:url" content="https://yjw0806.github.io/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="星耀枢纽：把 AI 扣进现实">
+<meta property="og:video:type" content="video/mp4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="星耀枢纽 · 一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统">
+<meta name="twitter:description" content="7 道现实门槛、8 个可验证模块、五层系统与三步开始；76.5 秒完整演示。">
+<meta name="twitter:image" content="https://aka.doubaocdn.com/s/LtDUVkjwVa">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://yjw0806.github.io/#website","url":"https://yjw0806.github.io/","name":"星耀枢纽 Stellar Hub","inLanguage":["zh-CN","en"],"description":"一句话目标，启动一套可验证、可确认、可复盘的 AI 创业运营系统。","publisher":{"@id":"https://yjw0806.github.io/#organization"}},{"@type":"Organization","@id":"https://yjw0806.github.io/#organization","name":"星耀枢纽 Stellar Hub","url":"https://yjw0806.github.io/","sameAs":["https://github.com/yjw0806/xingyao-hub"]},{"@type":"SoftwareApplication","name":"星耀枢纽 Stellar Hub","alternateName":"Stellar Hub","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://yjw0806.github.io/","description":"面向一人公司、独立开发者、小团队与返乡创业者的 AI 创业运营系统：7 道现实门槛、8 个可验证模块、五层系统与三步开始。","inLanguage":["zh-CN","en"],"featureList":["7 道现实门槛","8 个可验证模块","五层系统：方向层、计划层、执行层、经营层、智能层","可编辑、可确认、可追踪的参考草案","真实业务记录与空态","默认本机免费模型"],"sameAs":["https://github.com/yjw0806/xingyao-hub"]}]}</script>
 
 <link rel="canonical" href="https://yjw0806.github.io/">
-
 <link rel="alternate" hreflang="zh-CN" href="https://yjw0806.github.io/">
-
 <link rel="alternate" hreflang="en" href="https://yjw0806.github.io/en/">
-
 <link rel="alternate" hreflang="x-default" href="https://yjw0806.github.io/">
-
 <style>
-
 :root{--bg:#070b1a;--bg2:#0d1430;--card:#111a3a;--line:rgba(255,255,255,.1);--tx:#f2f5ff;--tx2:#b9c3e6;--tx3:#8391bd;--acc:#7c9cff;--acc2:#62e6c8;--warn:#ffd479;--radius:18px}
-
 *{box-sizing:border-box;margin:0;padding:0}
-
 html{scroll-behavior:smooth}
-
 body{font:15px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--tx);background:radial-gradient(1100px 520px at 82% -8%,rgba(124,156,255,.22),transparent 62%),radial-gradient(760px 420px at 8% 8%,rgba(98,230,200,.1),transparent 58%),var(--bg);min-height:100vh}
-
 a{color:var(--acc);text-decoration:none}
-
 a:hover{text-decoration:underline}
-
 header{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.84);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-
 .nav{max-width:1120px;margin:0 auto;padding:13px 20px;display:flex;align-items:center;gap:18px}
-
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;color:var(--tx);white-space:nowrap}
-
 .dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 0 14px rgba(124,156,255,.9)}
-
 .brand small{font-weight:600;color:var(--tx3);font-size:11px;letter-spacing:1.2px}
-
 .nav nav{margin-left:auto;display:flex;gap:16px;font-size:13.5px}
-
 .nav nav a{color:var(--tx2)}
-
 .lang-link{padding:6px 11px;border-radius:999px;border:1px solid rgba(124,156,255,.35);color:#c9d6ff;font-size:12.5px;font-weight:700;white-space:nowrap}
-
 .lang-link:hover{text-decoration:none;background:rgba(124,156,255,.14)}
-
 .cta-sm{padding:8px 14px;border-radius:999px;background:linear-gradient(135deg,var(--acc),#8b7dff);color:#fff;font-weight:700;font-size:13px;white-space:nowrap}
-
 .cta-sm:hover{text-decoration:none;filter:brightness(1.08)}
-
 .wrap{max-width:1120px;margin:0 auto;padding:56px 20px 0}
-
 .kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;border:1px solid rgba(124,156,255,.35);background:rgba(124,156,255,.1);color:#c9d6ff;font-size:12.5px;font-weight:600}
-
 .kicker i{width:7px;height:7px;border-radius:50%;background:var(--acc2);box-shadow:0 0 8px var(--acc2)}
-
 h1{font-size:clamp(36px,6.2vw,62px);line-height:1.12;letter-spacing:-1.4px;margin:18px 0 10px;font-weight:850}
-
 h1 small{display:block;margin-top:14px;font-size:clamp(18px,2.8vw,28px);letter-spacing:-.3px;font-weight:650;color:var(--tx2)}
-
 .lead{max-width:860px;margin-top:18px;font-size:17px;color:var(--tx2)}
-
 .lead b{color:var(--tx)}
-
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-
 .btn{padding:12px 20px;border-radius:12px;font-weight:750;font-size:15px;border:1px solid var(--line);color:var(--tx);background:rgba(255,255,255,.04)}
-
 .btn:hover{text-decoration:none;transform:translateY(-1px)}
-
 .btn.p{background:linear-gradient(135deg,var(--acc),#8b7dff);border-color:transparent;color:#fff;box-shadow:0 10px 30px rgba(124,156,255,.28)}
-
 .pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
-
 .pill{padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--tx2);font-size:12.5px}
-
 .sec-h{margin-top:16px;font-size:12px;font-weight:800;letter-spacing:2.2px;color:var(--acc)}
-
 h2{font-size:clamp(24px,4vw,36px);line-height:1.25;letter-spacing:-.5px;margin:8px 0 10px;font-weight:800}
-
 .sub{max-width:860px;color:var(--tx2);margin-bottom:24px}
-
 .grid{display:grid;gap:14px}
-
 .g3{grid-template-columns:repeat(3,1fr)}
-
 .g2{grid-template-columns:repeat(2,1fr)}
-
 .card{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:var(--radius);padding:20px}
-
 .card h3{font-size:16px;margin-bottom:8px;font-weight:780}
-
 .card p{font-size:13.5px;color:var(--tx2)}
-
 .card img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin-bottom:12px;display:block}
-
 .num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:11px;font-weight:850;font-size:15px;color:#071022;background:linear-gradient(135deg,var(--acc),var(--acc2));margin-bottom:10px}
-
 .steps{counter-reset:s;display:grid;gap:12px}
-
 .step{position:relative;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 18px 18px 16px;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:var(--radius)}
-
 .step:before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:850;font-size:17px;color:#071022;background:linear-gradient(135deg,var(--acc),var(--acc2))}
-
 .step b{display:block;font-size:16px;margin-bottom:4px}
-
 .step span{font-size:13.5px;color:var(--tx2)}
-
 .note{margin-top:18px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,212,121,.3);background:rgba(255,212,121,.07);color:#f3e2b8;font-size:13.5px}
-
 ul.clean{list-style:none;display:grid;gap:11px;margin-top:4px}
-
 ul.clean li{position:relative;padding-left:22px;color:var(--tx2);font-size:14px}
-
 ul.clean li:before{content:"";position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
-
 ul.clean b{color:var(--tx)}
-
 .video-card{margin-top:0;padding:clamp(16px,3vw,24px);border-radius:var(--radius);border:1px solid rgba(98,230,200,.32);background:linear-gradient(180deg,rgba(98,230,200,.085),rgba(124,156,255,.05))}
-
 .video-tag{display:inline-flex;align-items:center;gap:8px;padding:5px 11px;border-radius:999px;border:1px solid rgba(98,230,200,.35);background:rgba(98,230,200,.1);color:#c9f5e9;font-size:12px;font-weight:650}
-
 .video-tag i{width:7px;height:7px;border-radius:50%;background:var(--acc2);box-shadow:0 0 8px var(--acc2)}
-
 .demo-video{width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);display:block;background:#040917;margin-top:16px}
-
 .video-meta{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;font-size:12.5px;color:var(--tx3);margin-top:10px}
-
 .video-foot{font-size:12.5px;color:var(--tx3);margin:12px 0 0}
-
 .video-shell{position:relative;margin-top:16px;border-radius:14px;overflow:hidden}
-
 .video-shell .demo-video{margin-top:0}
-
 .play-cta{position:absolute;inset:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:24px;border:0;cursor:pointer;color:#fff;text-align:center;background:linear-gradient(180deg,rgba(4,9,23,.12),rgba(4,9,23,.56));border-radius:14px}
-
 .play-cta:hover{background:linear-gradient(180deg,rgba(4,9,23,.06),rgba(4,9,23,.44))}
-
 .play-icon{display:inline-flex;align-items:center;justify-content:center;width:74px;height:74px;padding-left:4px;border-radius:50%;font-size:26px;background:linear-gradient(135deg,var(--acc),#8b7dff);box-shadow:0 12px 40px rgba(124,156,255,.55)}
-
 .play-cta strong{font-size:clamp(18px,3vw,26px);font-weight:850;letter-spacing:-.2px;text-shadow:0 2px 18px rgba(0,0,0,.55)}
-
 .play-cta small{font-size:13px;color:#dbe4ff;text-shadow:0 1px 10px rgba(0,0,0,.55)}
-
 @media(max-width:700px){.play-icon{width:56px;height:56px;font-size:20px}.play-cta{padding:14px;gap:4px}.play-cta small{font-size:11.5px}}
-
 .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:20px}
-
 .contact-card{padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025))}
-
 .contact-card h3{font-size:19px;margin-bottom:8px;font-weight:800}
-
 .contact-card>p{font-size:13.5px;color:var(--tx2);max-width:560px}
-
 .contact-links{display:grid;gap:10px;margin-top:18px}
-
 .contact-link{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.035);color:var(--tx)}
-
 .contact-link:hover{text-decoration:none;border-color:rgba(124,156,255,.55)}
-
 .contact-link small{display:block;font-size:11.5px;color:var(--tx3);margin-bottom:2px}
-
 .contact-link b{font-size:15px;font-weight:700;word-break:break-all}
-
 .contact-link em{font-style:normal;font-size:12px;color:var(--acc);white-space:nowrap}
-
 .qr-card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
-
 .qr-card img{width:180px;height:auto;max-width:100%;border-radius:12px;border:1px solid var(--line);background:#fff;padding:5px}
-
 .qr-card p{font-size:13px;color:var(--tx2)}
-
 .qr-card .expire{font-size:12px;color:var(--warn)}
-
 footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 20px 44px;color:var(--tx3);font-size:12.5px}
-
 .foot{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
-
 .foot a{color:var(--tx2)}
-
 @media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
-
 @media(max-width:700px){.nav nav{display:none}.g3,.g2,.contact-grid{grid-template-columns:1fr}.wrap{padding-top:40px}.nav{padding:12px 16px}.lead{font-size:15.5px}.btn{flex:1;text-align:center}.foot{display:block}.foot span{display:block;margin-bottom:8px}.contact-card{padding:20px}.contact-link{flex-direction:column;align-items:flex-start;gap:4px}}
-
 </style>
-
 <script src="./assets/attr-forward.js" defer></script>
-
 </head>
-
 <body>
-
 <header>
-
   <div class="nav">
-
     <a class="brand" href="#top"><span class="dot"></span>星耀枢纽 <small>STELLAR HUB</small></a>
-
     <nav aria-label="页面导航">
-
       <a href="#demo-video">新版视频</a>
-
       <a href="#why">存在意义</a>
-
       <a href="#loop">五层系统</a>
-
       <a href="#start">3 步开始</a>
-
       <a href="#highlights">功能亮点</a>
-
       <a href="#boundary">负责方式</a>
-
       <a href="#contact">联系加入</a>
-
     </nav>
-
     <a class="lang-link" href="./en/" hreflang="en" lang="en">English</a>
-
     <a class="cta-sm" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">进入公测 ↗</a>
-
   </div>
-
 </header>
-
 <main id="top">
-
   <section class="wrap">
-
     <span class="kicker"><i></i> v3.0.0 公测 · 一句话目标，启动你的 AI 创业运营系统</span>
-
     <h1>一句话目标，<small>启动一套可验证、可确认、可复盘的 AI 创业运营系统</small></h1>
-
     <p class="lead"><b>把 AI 扣进现实，从一句话开始：</b>星耀枢纽先用 7 道现实门槛算清启动成本、工时、单位毛利与 7 天付费验证，再把目标拆成 8 个可验证模块；AI 生成可编辑的参考草案，关键动作由你确认后执行；信息不足时标注「待补证」，页面数据取自真实记录；默认使用本机免费模型。面向一人公司、独立开发者、小团队与返乡创业者。</p>
-
     <div class="video-card" id="demo-video">
-
       <span class="video-tag"><i></i> 76.5 秒 · 完整开场动画 + 5 个真实功能界面 · 原创合成配乐</span>
-
       <div class="video-shell">
-
         <video class="demo-video" id="demoVideo" controls playsinline preload="none" poster="https://aka.doubaocdn.com/s/LtDUVkjwVa" width="1600" height="900"><source src="https://aka.doubaocdn.com/s/nHo9gLUYkJ" type="video/mp4">你的浏览器不支持 HTML5 视频播放。<a href="https://aka.doubaocdn.com/s/nHo9gLUYkJ">下载中文版视频（MP4，约 23 MB）</a>。</video>
-
         <button class="play-cta" type="button" onclick="this.style.display='none';document.getElementById('demoVideo').play()"><span class="play-icon">▶</span><strong>76 秒看懂星耀枢纽</strong><small>完整开场动画 · 5 个真实功能界面 · 点击播放</small></button>
-
       </div>
-
       <div class="video-meta"><span>中文版 · 76.5 秒 · 1920×1080 · 25fps</span><span><a href="https://aka.doubaocdn.com/s/k2Bm3WHDnN" target="_blank" rel="noopener">中文字幕 SRT ↗</a> · <a href="https://aka.doubaocdn.com/s/NECIVBE8OY" target="_blank" rel="noopener">English version (75.1s) ↗</a> · <a href="https://aka.doubaocdn.com/s/43RSmxXbXp" target="_blank" rel="noopener">English SRT ↗</a></span></div>
-
       <p class="video-foot">视频开头完整保留星耀枢纽开场动画：粒子汇聚成标题 → 碎裂 → 星环 → 星系。正片包含「为什么是星耀枢纽」「五步 AI 创业运营闭环」两张信息卡，以及创业陪跑、创业想法库、AI 原生联营、联合运营工作台、大智汇 AI 五段真实界面。全部录制自真实登录后的产品界面；演示输入用于展示字段流程，客户、收入与市场规模等字段保持真实空白；录制过程包含只读浏览、展开菜单与文字输入。</p>
-
     </div>
-
     <div class="btns">
-
       <a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">进入公测 ↗</a>
-
       <a class="btn" href="./articles/v3-8-modules.html">阅读完整图文说明 ↗</a>
-
       <a class="btn" href="./first-minute.html">1 分钟指南 ↗</a>
-
     </div>
-
     <div class="pills" aria-label="核心价值">
-
       <span class="pill">一句话启动</span>
-
       <span class="pill">五层系统闭环</span>
-
       <span class="pill">7 道现实门槛</span>
-
       <span class="pill">8 个可验证模块</span>
-
       <span class="pill">可编辑 · 可确认 · 可追踪</span>
-
       <span class="pill">默认本机免费引擎</span>
-
     </div>
-
     <p class="note"><b>使用方式：</b>AI 生成的内容作为可编辑的参考草案，发布、签约、交易与公开承诺由你确认后执行。7 天付费验证需要你真实联系客户并收到真实付费；7 道现实门槛帮你把方向算清楚。平台提供信息撮合与流程工具服务；资金托管、履约担保与结算由交易各方自行安排。</p>
-
   </section>
-
-
 
   <section id="why" class="wrap">
-
     <p class="sec-h">WHY STELLAR HUB</p>
-
     <h2>为什么需要星耀枢纽：让每个创业动作接进同一套系统</h2>
-
     <p class="sub">当一个人同时做产品、获客、交付和算账，最稀缺的是让每个决定有依据、每步行动接得上。星耀枢纽把选方向、拆行动、推执行、管经营、控成本放进一条工作流：判断有来源，草案可编辑，执行有记录，交付可复盘。</p>
-
     <div class="grid g3">
-
       <div class="card"><span class="num">01</span><h3>方向有依据</h3><p>创业想法库先联网核验公开来源，再用 7 道现实门槛核算启动成本、工时、单位毛利、7 天付费验证、停止条件与合规；通过门槛的方向进入推荐列表，信息不足时标注「待补证」。</p></div>
-
       <div class="card"><span class="num">02</span><h3>行动有闭环</h3><p>一句话目标拆成 8 个可验证模块，按「目标 → 计划 → 人工确认 → 执行 → 交付 → 洞察」推进；每一步都能回看依据、修改草案、确认交付。</p></div>
-
       <div class="card"><span class="num">03</span><h3>成本有边界</h3><p>默认本机免费模型，支持本地知识库与工具调用；需要更强模型时，付费模型明示费用与按量计费，由你决定何时切换。</p></div>
-
     </div>
-
   </section>
-
-
 
   <section id="loop" class="wrap">
-
     <p class="sec-h">ONE SYSTEM, FIVE LAYERS</p>
-
     <h2>一套系统，五层能力：星耀枢纽怎么帮你做 AI 创业运营</h2>
-
     <p class="sub">像操作系统调度硬件一样，星耀枢纽用五层能力调度一家小公司的创业流程：方向层定方向，计划层拆行动，执行层推交付，经营层管结果，智能层控成本。五个环节按创业真实发生的顺序接成一条主线，每一步都能回看依据、修改草案、确认交付。</p>
-
     <div class="steps">
-
       <div class="step"><div><b>01 方向层 · 选方向 · 创业想法库</b><span>联网核验公开来源，再做现实门槛硬核算：启动成本、工时、单位毛利、7 天付费验证、停止条件、合规核查。通过 7 道现实门槛的方向进入推荐列表；信息不足时标注「待补证」。</span></div></div>
-
       <div class="step"><div><b>02 计划层 · 拆行动 · 创业陪跑工作台</b><span>一句话目标拆成 8 个可验证模块：创业诊断、机会雷达、客户验证、定位与主张、MVP 设计、获客实验、增长复盘、财务与联营。信息不足时标注「待补证」，客户和收入等字段保留空白。</span></div></div>
-
       <div class="step"><div><b>03 执行层 · 推执行 · AI 原生联营工作台</b><span>按「目标 → 计划 → 人工确认 → 执行 → 交付 → 洞察」推进。计划由 AI 生成，经你确认后创建任务；每一步都能回看依据、修改草案。</span></div></div>
-
       <div class="step"><div><b>04 经营层 · 管经营 · 联合运营工作台</b><span>联营项目、联合活动、待办、成果与财务结算入口放进同一条主线，配合六步路径看清下一步。指标全部来自真实业务记录，当前没有记录时显示真实空态或 0。</span></div></div>
-
       <div class="step"><div><b>05 智能层 · 控成本 · 大智汇 AI</b><span>默认本机免费模型，支持本地知识库与工具调用；需要更强模型时，付费模型明确标注费用与按量计费说明，让你在知情后再切换。</span></div></div>
-
     </div>
-
   </section>
-
-
 
   <section id="start" class="wrap">
-
     <p class="sec-h">START IN THREE STEPS</p>
-
     <h2>三步开始：把第一句话变成第一份确认计划</h2>
-
     <p class="sub">从打开公测入口到推进第一项行动，只需要三步。每一步的输入和结果都留在你的工作台里。</p>
-
     <div class="grid g3">
-
       <div class="card"><span class="num">1</span><h3>写下第一句话</h3><p>用一句话描述你想做的生意或想解决的问题，例如「给社区水果店做临期库存提醒，按月收费」。创业陪跑会用这句话生成 8 个模块草案。</p></div>
-
       <div class="card"><span class="num">2</span><h3>核对现实与草案</h3><p>查看 7 道现实门槛的核算结果、公开来源和 8 个模块草案；缺信息标「待补证」，你补充或修改后再确认。</p></div>
-
       <div class="card"><span class="num">3</span><h3>确认并推进交付</h3><p>选定要推进的模块和计划，确认后创建任务；在联合运营工作台跟踪待办、成果与结算记录，形成可复盘的经营主线。</p></div>
-
     </div>
-
     <div class="btns"><a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">马上写下第一句话 ↗</a><a class="btn" href="./first-minute.html">看 1 分钟中文指南 ↗</a></div>
-
   </section>
-
-
 
   <section id="highlights" class="wrap">
-
     <p class="sec-h">REAL PRODUCT HIGHLIGHTS</p>
-
     <h2>视频里的 5 个真实亮点</h2>
-
     <p class="sub">以下均为真实产品界面截图；画面中的 0 与空态为当时的数据状态。</p>
-
     <div class="grid g2">
-
       <div class="card"><img src="https://aka.doubaocdn.com/s/yqC1Obe1d1" alt="创业陪跑工作台真实界面" loading="lazy"><h3>创业陪跑：一句话 → 8 个可验证模块</h3><p>一句话目标拆成 8 份可编辑、可确认、可追踪的草案；缺字段会明确标注「待补证」。</p></div>
-
       <div class="card"><img src="https://aka.doubaocdn.com/s/6b52NEyxtF" alt="创业想法库真实界面" loading="lazy"><h3>创业想法库：先过现实门槛，再决定做什么</h3><p>证据白名单 + 成本、工时、毛利、7 天付费验证与合规硬核算；通过门槛的方向进入推荐列表，当前没有通过项时显示真实空态。</p></div>
-
       <div class="card"><img src="https://aka.doubaocdn.com/s/601ASlhVaU" alt="AI 原生联营工作台真实界面" loading="lazy"><h3>AI 原生联营：AI 给计划，人确认后才执行</h3><p>目标 → 计划 → 人工确认 → 执行 → 交付 → 洞察；计划经你人工确认后才创建任务。</p></div>
-
       <div class="card"><img src="https://aka.doubaocdn.com/s/nyIfOUTvC5" alt="联合运营工作台真实界面" loading="lazy"><h3>联合运营工作台：真实业务指标与六步路径</h3><p>下一步行动、六步路径、待办、成果与结算入口在同一工作台；进行中项目 0、待办 3 是当时的真实记录。</p></div>
-
       <div class="card"><img src="https://aka.doubaocdn.com/s/R95KPVSgPN" alt="大智汇 AI 模型菜单真实界面" loading="lazy"><h3>大智汇 AI：默认本机免费，付费按量明示</h3><p>平台本机免费模型优先，支持本地知识库与工具调用；付费模型明确标注费用和按量计费说明。</p></div>
-
       <div class="card"><img src="https://aka.doubaocdn.com/s/VYeeblAbUM" alt="星耀枢纽完整开场动画" loading="lazy"><h3>完整开场动画：把 AI 扣进现实</h3><p>粒子在星空中汇聚成标题，碎裂后重组成星环、点亮星系。新版视频完整保留这段开场动画，中英文版本各自对应本地化标题。</p></div>
-
     </div>
-
   </section>
-
-
 
   <section id="boundary" class="wrap">
-
     <p class="sec-h">HOW WE WORK</p>
-
     <h2>负责方式：星耀枢纽如何把每一步说清楚</h2>
-
     <ul class="clean">
-
       <li><b>把收益交给真实验证。</b>7 天付费验证需要你真实联系客户、真实收到付费；7 道现实门槛帮你提前算清成本、工时、毛利与合规，让每一步都有依据。</li>
-
       <li><b>数据取自真实记录。</b>信息不足时标注「待补证」；当前没有记录时显示真实空态，客户、收入、市场规模与用户数字段等待你的真实数据填入。</li>
-
       <li><b>费用提前说明。</b>默认本机免费模型；付费模型明示费用、按量计费，切换前提示。</li>
-
       <li><b>关键决定由你确认。</b>AI 输出作为可编辑的参考草案，配合客户访谈、法务、财务与投资等专业意见使用；对外发布、签约、交易与公开承诺由你确认后执行。</li>
-
       <li><b>平台角色清晰。</b>平台提供信息撮合与流程工具服务；资金托管、履约担保与结算由交易各方自行安排。</li>
-
     </ul>
-
     <div class="btns"><a class="btn" href="./articles/v3-8-modules.html">阅读完整图文说明：五层系统与 5 个亮点 ↗</a><a class="btn" href="./en/articles/v3-8-modules.html" hreflang="en" lang="en">Read in English ↗</a></div>
-
   </section>
-
-
 
   <section id="contact" class="wrap">
-
     <p class="sec-h">CONTACT</p>
-
     <h2>立即体验 / 联系我们</h2>
-
     <p class="sub">先看完整演示视频，再写下你的第一句话。欢迎通过公测入口体验，也欢迎反馈问题或合作方向。</p>
-
     <div class="btns" style="margin-top:0"><a class="btn p" href="https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&amp;shareId=f2c81f76de29416b8e2715f4aec4c9d1&amp;ch=github&amp;pid=jpr_fc827240f5f1" target="_blank" rel="noopener">进入公测（GitHub 渠道）↗</a><a class="btn" href="./first-minute.html">看 1 分钟中文指南 ↗</a><a class="btn" href="./en/first-minute.html" hreflang="en" lang="en">English Guide ↗</a></div>
-
     <div class="contact-grid">
-
       <div class="contact-card">
-
         <h3>直接联系我们</h3>
-
         <p>发送邮件说明你的问题或合作方向；收到后会尽快回复。</p>
-
         <div class="contact-links">
-
           <a class="contact-link" href="mailto:1204776001@qq.com"><span><small>邮箱</small><b>1204776001@qq.com</b></span><em>发邮件 ↗</em></a>
-
           <a class="contact-link" href="https://github.com/yjw0806/xingyao-hub/issues" target="_blank" rel="noopener"><span><small>问题反馈</small><b>GitHub Issues</b></span><em>去留言 ↗</em></a>
-
         </div>
-
       </div>
-
       <div class="contact-card qr-card">
-
         <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7" alt="星耀枢纽微信群二维码" width="180" height="253" loading="lazy">
-
         <p>微信扫码加入「星耀枢纽」交流群</p>
-
         <p class="expire">群二维码 12 月 25 日前有效；失效请用邮箱联系</p>
-
       </div>
-
     </div>
-
   </section>
-
 </main>
-
 <footer>
-
   <div class="foot">
-
     <span>星耀枢纽 · STELLAR HUB ｜ 把 AI 扣进现实 ｜ 浏览本页无需填写个人信息</span>
-
     <span><a href="./en/" hreflang="en" lang="en">English Version</a> · <a href="https://github.com/yjw0806/xingyao-hub" target="_blank" rel="noopener">GitHub 公开仓库</a> · <a href="./articles/v3-8-modules.html">完整图文说明</a> · 页面更新：2026-12-20</span>
-
   </div>
-
 </footer>
-
 </body>
-
 </html>
