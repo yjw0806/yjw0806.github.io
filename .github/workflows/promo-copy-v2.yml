@@ -1,0 +1,27 @@
+name: Apply promo copy v2
+on:
+  push:
+    paths:
+      - ".promo-copy-v2-trigger"
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and commit updated pages
+        run: |
+          set -e
+          curl -fsSL "https://aka.doubaocdn.com/s/ZfdoM1MgVS" -o index.html
+          curl -fsSL "https://aka.doubaocdn.com/s/3vefi45sme" -o en/index.html
+          curl -fsSL "https://aka.doubaocdn.com/s/HjDEJc8rYV" -o first-minute.html
+          curl -fsSL "https://aka.doubaocdn.com/s/fChSZVKFZ8" -o en/first-minute.html
+          curl -fsSL "https://aka.doubaocdn.com/s/N9yVS09Sbr" -o en/articles/v3-8-modules.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html en/index.html first-minute.html en/first-minute.html en/articles/v3-8-modules.html
+          git diff --cached --quiet || git commit -m "Apply positive promo copy v2 to landing and guide pages"
+          git push
