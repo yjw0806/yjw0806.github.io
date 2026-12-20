@@ -35,6 +35,14 @@
 | **全站 AI 助手 + 桌面伙伴 A-Yao** | 业务页 AI 能力条、大智汇 AI 与经营顾问浮窗连接真实接口；桌面小窗支持要日报、充能、直接对话 | 查询返回真实条数或真实空态；写入先生成计划、确认后执行、留痕并支持撤销；桌宠跟随主界面语言与大智汇模型 |
 | **中英双语** | 中文 / English 一键切换，星域引擎、桌面伙伴与主界面同步跟随 | 英文模式界面切换为英文，用户输入与真实业务记录保持原文，数据口径一致 |
 
+## 更多真实能力与适合谁（v4.4）
+
+- **适合谁**：一人公司与独立创始人；独立开发者与小团队；返乡创业者与本地项目；运营、增长与内容负责人。每类用户都可以从任意一层开始，数据留在自己的工作台。
+- **返乡生成**：填家乡地区、当地资源、个人技能、预算与每周可投入时间，联网调研并生成附公开来源的创业想法，再过 7 道现实门槛核算。
+- **12 章创业方法论**：每章给出要点、可执行动作与原文直达，支持标记已读与展开全部要点。
+- **分账规则引擎**：为联营合作配置比例、固定金额、阶梯返利三种分账模式，支持版本化管理。
+- **全局搜索**：一个入口直达站内功能页、内部记录与 AI 联网搜索。
+
 ## 三步开始
 
 1. **写下第一句话**：用一句话描述想做的生意或想解决的问题，创业陪跑生成 8 个模块草案。
@@ -78,6 +86,14 @@
 - **Dazhihui AI (intelligence layer)**: local free models by default with a local knowledge base, tool calls and 8 operations scenarios—goal breakdown, campaign planning, content optimization, user growth, conversion improvement, data analysis, problem diagnosis and retrospective review—answered in six fixed parts. Paid models show pricing and per-use billing.
 - **Site-wide AI assistant + desktop companion A-Yao**: page-level AI bars, Dazhihui AI and the floating business advisor connect to real APIs; queries return real counts or a real empty state, writes plan first, run after confirmation, leave an audit trail and support undo. A-Yao offers daily reports, recharge and direct chat, and follows the main interface language and model.
 - **Bilingual EN / 中文**: switch the interface language; Stellar Engine, the desktop companion and the main UI follow along while user input and real business records stay in their original language.
+
+### More real capabilities and who it is for (v4.4)
+
+- **Who it is for**: solo founders and indie builders; independent developers and small teams; returning-home and local founders; operations, growth and content leads. Start at any layer; records stay in your workspace.
+- **Hometown Generation**: enter hometown, local resources, skills, budget and weekly hours to research and generate sourced business ideas, then run the same seven reality gates.
+- **12-chapter Startup Playbook**: key points, actionable steps and links to original text per chapter, with read-state tracking and expandable takeaways.
+- **Split-rule engine**: percentage, fixed-amount and tiered-rebate revenue shares for joint operations with versioned management.
+- **Global search**: one entry for feature pages, internal records and AI web search.
 
 ### Start in three steps
 
