@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a broken link, incorrect content or other problem on the English site
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+      placeholder: https://yjw0806.github.io/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      placeholder: Describe the problem clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: What should have happened instead?
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Browser, operating system, screen size
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing Issues first.
+          required: true
+        - label: I did not include passwords, tokens or personal data.
+          required: true

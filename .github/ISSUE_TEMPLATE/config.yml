@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Public beta
+    url: https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1&ch=github&pid=jpr_fc827240f5f1
+    about: Try Stellar Hub v3.0.0 public beta
+  - name: English 1-minute guide
+    url: https://yjw0806.github.io/first-minute.html
+    about: Quick start in one minute
+  - name: Security report
+    url: mailto:1204776001@qq.com
+    about: Report a security issue privately
